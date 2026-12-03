@@ -1,70 +1,75 @@
 <!doctype html>
 <html lang="ko"><head><meta name="robots" content="noindex, nofollow, noarchive"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>이런 문항으로 지원자를 만나요 · 면접관 훈련소</title>
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942;--teal:#1F8A70;--navy:#27415B;--cream:#FFF4D2}
+:root{--paper:#F8F7F4;--dots:#EEEAE3;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#8C5E52;--amber:#C9AD7A;--teal:#3F6E68;--navy:#27415B;--cream:#FFF4D2}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
 main{max-width:980px;margin:0 auto}
-a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
-.k{display:inline-block;margin-top:26px;background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:0 12px;font-family:'Jua',sans-serif;font-size:15px}
-h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(30px,5.5vw,46px);margin:8px 0 6px;line-height:1.15;text-wrap:balance}
+a.back{font-weight:700;display:inline-block;text-decoration:none;color:var(--ink);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 16px;box-shadow:var(--sh-s)}
+.k{font-weight:700;display:inline-block;margin-top:26px;background:var(--amber);border:1px solid var(--line);border-radius:999px;padding:0 12px;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:15px}
+h1{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:clamp(30px,5.5vw,46px);margin:8px 0 6px;line-height:1.15;text-wrap:balance}
 .lead{margin:0 0 20px;color:var(--soft);font-size:17px}
 .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
-.search{flex:1;min-width:200px;max-width:360px;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 16px}
+.search{flex:1;min-width:200px;max-width:360px;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px}
 .search:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
 .cnt{color:var(--soft);font-size:14px}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
-.tab{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:3px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tab{font-weight:700;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 16px;cursor:pointer;box-shadow:var(--sh-s)}
 .tab small{font-family:'Noto Sans KR',sans-serif;font-size:12px;margin-left:4px;color:var(--soft)}
-.tab[aria-selected="true"]{background:var(--ink);color:#FFF6E3;transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:#FFF6E3;transform:translateY(2px);box-shadow:var(--sh-s)}
 .tab[aria-selected="true"] small{color:var(--amber)}
 .tab:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
-.panel{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:18px}
 .intro{margin:0 0 14px;color:var(--soft)}
 .tip{background:var(--ink);color:#FFF6E3;border-radius:16px;padding:10px 16px;margin:0 0 16px;font-size:14.5px}
-.tip b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:17px;margin-right:6px}
+.tip b{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;color:var(--amber);font-size:17px;margin-right:6px}
 .list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
-.q{border:3px solid var(--ink);border-radius:18px;background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.q{border:1px solid var(--line);border-radius:18px;background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
 .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.co{font-family:'Jua',sans-serif;font-size:15px;background:var(--amber);border:2px solid var(--ink);border-radius:999px;padding:0 12px}
-.yr,.len,.ct{font-size:12.5px;border:2px solid var(--ink);border-radius:999px;padding:0 9px;background:var(--cream)}
+.co{font-weight:700;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:15px;background:var(--amber);border:1px solid var(--line);border-radius:999px;padding:0 12px}
+.yr,.len,.ct{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:0 9px;background:var(--cream)}
 .len{background:#D6DEF5}
 .ct{background:#CFE0D4}
 .q p{margin:0;font-size:15px;overflow-wrap:anywhere}
 .empty{padding:20px;text-align:center;color:var(--soft)}
-.next{margin-top:26px;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:14px 18px;color:var(--soft);font-size:14.5px}
+.next{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:14px 18px;color:var(--soft);font-size:14.5px}
 .next a{color:var(--ink);font-weight:700}
-.sh{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;margin:22px 0 10px;display:flex;gap:8px;align-items:center}
-.sh em{font-style:normal;font-family:'Noto Sans KR',sans-serif;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:0 10px;background:var(--cream)}
+.sh{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:21px;margin:22px 0 10px;display:flex;gap:8px;align-items:center}
+.sh em{font-style:normal;font-family:'Noto Sans KR',sans-serif;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:0 10px;background:var(--cream)}
 .note2{margin:0 0 12px;font-size:13.5px;color:var(--soft)}
 .inds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.ind-b{font-family:'Jua',sans-serif;font-size:14px;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 12px;cursor:pointer}
+.ind-b{font-weight:700;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 12px;cursor:pointer}
 .ind-b small{font-family:'Noto Sans KR',sans-serif;font-size:11.5px;color:var(--soft);margin-left:4px}
 .ind-b[aria-pressed="true"]{background:var(--ink);color:#FFF6E3}
 .ind-b[aria-pressed="true"] small{color:var(--amber)}
 .ind-b:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-.ind{font-size:12.5px;border:2px solid var(--ink);border-radius:999px;padding:0 9px;background:#F9D9CF}
+.ind{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:0 9px;background:#F9D9CF}
 .q.r{background:#FFFDF6}
 .src{align-self:flex-start;font-size:13px;color:var(--navy);font-weight:700}
 .insight{margin-top:26px;background:var(--ink);color:#FFF6E3;border-radius:20px;padding:16px 18px}
-.insight h3{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;color:var(--amber);margin:0 0 8px}
+.insight h3{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:21px;color:var(--amber);margin:0 0 8px}
 .insight ul{margin:0;padding-left:20px}
 .insight li{margin:6px 0;font-size:14.5px}
 .ovw{margin-top:34px}
-.ovw>h2{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(24px,4vw,32px);margin:0 0 4px}
+.ovw>h2{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:clamp(24px,4vw,32px);margin:0 0 4px}
 .ovw .sub{margin:0 0 14px;color:var(--soft);font-size:14.5px}
 .ovg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
-.ovc{background:#FFFDF6;border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:14px 16px;min-width:0}
-.ovc h3{font-family:'Jua',sans-serif;font-weight:400;font-size:19px;margin:0 0 6px}
+.ovc{background:#FFFDF6;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:14px 16px;min-width:0}
+.ovc h3{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:19px;margin:0 0 6px}
 .ovc p{margin:0;font-size:14px;color:var(--soft)}
-.ovc .n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;border:2px solid var(--ink);align-items:center;justify-content:center;font-family:'Jua',sans-serif;margin-right:6px;font-size:15px}
-.take{margin-top:20px;background:var(--cream);border:3px dashed var(--ink);border-radius:18px;padding:14px 18px}
-.take h3{font-family:'Jua',sans-serif;font-weight:400;font-size:20px;margin:0 0 6px}
+.ovc .n{font-weight:700;display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;border:1px solid var(--line);align-items:center;justify-content:center;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;margin-right:6px;font-size:15px}
+.take{margin-top:20px;background:var(--cream);border:1px dashed var(--line2);border-radius:18px;padding:14px 18px}
+.take h3{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:20px;margin:0 0 6px}
 .take ul{margin:0;padding-left:20px;font-size:14.5px}
 .take li{margin:4px 0}
 .caveat{margin-top:14px;font-size:13px;color:var(--soft)}
+</style><style id="theme-c">
+:root{--paper:#F8F7F4;--dots:transparent;--ink:#1F2826;--soft:#4F5B58;--mute:#6B7572;--card:rgba(255,255,255,.8);--coral:#2F5D57;--amber:#ECE7DC;--teal:#3F6E68;--navy:#34425C;--sage:#DCE6E2;--cream:#F9F8F5;--redbg:#F3E6E2;
+  --line:rgba(31,40,38,.12);--line2:rgba(31,40,38,.28);--sh:0 1px 0 rgba(255,255,255,.7) inset,0 10px 28px rgba(35,48,46,.10);--sh-s:0 2px 8px rgba(35,48,46,.08);--sh-h:0 1px 0 rgba(255,255,255,.7) inset,0 16px 36px rgba(35,48,46,.16)}
+body{background:radial-gradient(ellipse 80% 70% at 60% 25%,#FFFFFF 0%,#F8F7F4 55%,#EFEDE8 100%) fixed!important;font-family:'Noto Sans KR','Noto Sans CJK KR',system-ui,sans-serif}
+h1{letter-spacing:-.02em}
 </style></head><body><main>
 <a class="back" href="peek.html">← 질문 엿보기</a>
 <span class="k" style="display:block;width:fit-content">자기소개서 문항</span>

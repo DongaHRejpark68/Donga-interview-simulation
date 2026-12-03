@@ -1,43 +1,48 @@
 <!doctype html>
 <html lang="ko"><head><meta name="robots" content="noindex, nofollow, noarchive"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>면접관은 훌륭한 질문자 · 면접관 훈련소</title>
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942}
+:root{--paper:#F8F7F4;--dots:#EEEAE3;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#8C5E52;--amber:#C9AD7A}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
 main{max-width:860px;margin:0 auto}
-a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
-.k{display:inline-block;margin-top:28px;background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:0 12px;font-family:'Jua',sans-serif;font-size:15px}
-h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(30px,5.5vw,46px);margin:10px 0 6px;line-height:1.15;text-wrap:balance}
+a.back{font-weight:700;display:inline-block;text-decoration:none;color:var(--ink);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 16px;box-shadow:var(--sh-s)}
+.k{font-weight:700;display:inline-block;margin-top:28px;background:var(--amber);border:1px solid var(--line);border-radius:999px;padding:0 12px;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:15px}
+h1{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:clamp(30px,5.5vw,46px);margin:10px 0 6px;line-height:1.15;text-wrap:balance}
 .lead{margin:0 0 24px;color:var(--soft);font-size:17px}
-.card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:26px 22px;color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:26px 22px;color:var(--soft)}
 .card p{margin:0}
 .sec{margin-top:40px}
-.sec h2{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(24px,4vw,30px);line-height:1.25;margin:0 0 12px;display:flex;gap:10px;align-items:center;text-wrap:balance}
+.sec h2{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:clamp(24px,4vw,30px);line-height:1.25;margin:0 0 12px;display:flex;gap:10px;align-items:center;text-wrap:balance}
 .sec h2 .n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--amber);display:inline-flex;align-items:center;justify-content:center;font-size:19px}
 .sec>p{margin:0 0 14px;font-size:16.5px;color:var(--soft);max-width:44em}
 .sec>p b{color:var(--ink)}
 .card+.card{margin-top:16px}
-.card h3{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;color:var(--ink);margin:0 0 6px}
+.card h3{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:21px;color:var(--ink);margin:0 0 6px}
 .card p+p{margin-top:8px}
-.q{display:inline-block;background:#FFF6E3;border:2px solid var(--ink);border-radius:16px 16px 16px 4px;padding:6px 14px;font-weight:700;color:var(--ink);margin:2px 0 10px}
+.q{display:inline-block;background:#FFF6E3;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:6px 14px;font-weight:700;color:var(--ink);margin:2px 0 10px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .grid .card+.card{margin-top:0}
 .qs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.qs li{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 5px 0 var(--ink);padding:18px 20px;color:var(--soft)}
+.qs li{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:18px 20px;color:var(--soft)}
 .qs li .q{margin-bottom:8px}
 .qs li p{margin:0}
-.tag{display:inline-block;font-family:'Jua',sans-serif;font-size:14px;color:#fff;background:var(--coral);border:2px solid var(--ink);border-radius:999px;padding:0 10px;margin-bottom:8px}
+.tag{font-weight:700;display:inline-block;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:14px;color:#fff;background:var(--coral);border:1px solid var(--line);border-radius:999px;padding:0 10px;margin-bottom:8px}
 .key{margin-top:16px;background:var(--ink);color:#FFF6E3;border-radius:20px;padding:16px 20px;font-size:16px}
-.key b{color:var(--amber);font-family:'Jua',sans-serif;font-weight:400;font-size:18px}
-.close{margin-top:44px;text-align:center;background:var(--amber);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:24px 22px}
+.key b{color:var(--amber);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:18px}
+.close{margin-top:44px;text-align:center;background:var(--amber);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:24px 22px}
 .close p{margin:0;font-size:16.5px}
-.close strong{font-family:'Jua',sans-serif;font-weight:400;font-size:24px;display:block;margin-bottom:6px}
+.close strong{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:24px;display:block;margin-bottom:6px}
 @media (max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style><style id="theme-c">
+:root{--paper:#F8F7F4;--dots:transparent;--ink:#1F2826;--soft:#4F5B58;--mute:#6B7572;--card:rgba(255,255,255,.8);--coral:#2F5D57;--amber:#ECE7DC;--teal:#3F6E68;--navy:#34425C;--sage:#DCE6E2;--cream:#F9F8F5;--redbg:#F3E6E2;
+  --line:rgba(31,40,38,.12);--line2:rgba(31,40,38,.28);--sh:0 1px 0 rgba(255,255,255,.7) inset,0 10px 28px rgba(35,48,46,.10);--sh-s:0 2px 8px rgba(35,48,46,.08);--sh-h:0 1px 0 rgba(255,255,255,.7) inset,0 16px 36px rgba(35,48,46,.16)}
+body{background:radial-gradient(ellipse 80% 70% at 60% 25%,#FFFFFF 0%,#F8F7F4 55%,#EFEDE8 100%) fixed!important;font-family:'Noto Sans KR','Noto Sans CJK KR',system-ui,sans-serif}
+h1{letter-spacing:-.02em}
 </style></head><body><main>
-<a class="back" href="peek-followup.html">← 책장으로</a>
-<span class="k" style="display:block;width:fit-content">질문 뒤에 이어 묻는 법 · 1권</span>
+<a class="back" href="peek-followup.html">← 아티클 모음</a>
+<span class="k" style="display:block;width:fit-content">면접 질문 · 아티클 · 출처 인사팀</span>
 <h1>면접관은 훌륭한 질문자</h1>
 <p class="lead">흔한 질문도 꼬리 질문을 붙이면 지원자의 진짜 가치관이 보여요. "존경하는 인물" 질문을 예로 살펴봐요.</p>
 

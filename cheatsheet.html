@@ -1,54 +1,59 @@
 <!doctype html>
 <html lang="ko"><head><meta name="robots" content="noindex, nofollow, noarchive"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>면접 당일 치트시트 · 면접관 훈련소</title>
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942;--teal:#1F8A70;--navy:#27415B;--cream:#FFF4D2;--redbg:#FCE3DC}
+:root{--paper:#F8F7F4;--dots:#EEEAE3;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#8C5E52;--amber:#C9AD7A;--teal:#3F6E68;--navy:#27415B;--cream:#FFF4D2;--redbg:#FCE3DC}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:22px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
 main{max-width:720px;margin:0 auto}
-a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
-h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(30px,8vw,44px);margin:20px 0 4px;line-height:1.15}
+a.back{font-weight:700;display:inline-block;text-decoration:none;color:var(--ink);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 16px;box-shadow:var(--sh-s)}
+h1{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:clamp(30px,8vw,44px);margin:20px 0 4px;line-height:1.15}
 .lead{margin:0 0 16px;color:var(--soft)}
 .jump{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px 8px;-webkit-overflow-scrolling:touch}
-.jump a{flex:none;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:15px;border:3px solid var(--ink);border-radius:999px;padding:0 13px;background:var(--card)}
+.jump a{font-weight:700;flex:none;text-decoration:none;color:var(--ink);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:15px;border:1px solid var(--line);border-radius:999px;padding:0 13px;background:var(--card)}
 section{margin-top:26px;scroll-margin-top:12px}
-h2{font-family:'Jua',sans-serif;font-weight:400;font-size:25px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h2{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:25px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
 h2 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:18px}
-.card{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:16px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:16px 16px}
 .card p{margin:0}
 .muted{color:var(--soft);font-size:14px}
 /* flow */
 .flow{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .flow li{display:flex;gap:12px;align-items:flex-start}
-.flow .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);font-family:'Jua',sans-serif;display:flex;align-items:center;justify-content:center;font-size:15px}
-.flow b{font-family:'Jua',sans-serif;font-weight:400;font-size:18px}
+.flow .n{font-weight:700;flex:none;width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;border:1px solid var(--line);font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;display:flex;align-items:center;justify-content:center;font-size:15px}
+.flow b{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:18px}
 .flow span{display:block;color:var(--soft);font-size:14.5px;line-height:1.45}
 /* time bar */
-.tb{display:flex;height:44px;border:3px solid var(--ink);border-radius:14px;overflow:hidden;margin:6px 0 12px}
-.tb div{display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;font-size:13px;color:var(--ink);border-right:2px solid var(--ink);min-width:0}
+.tb{display:flex;height:44px;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:6px 0 12px}
+.tb div{font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:13px;color:var(--ink);border-right:1px solid var(--line);min-width:0}
 .tb div:last-child{border-right:0}
 .tl{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14.5px}
 .tl li{display:flex;gap:10px;align-items:baseline}
-.tl em{flex:none;font-style:normal;font-family:'Jua',sans-serif;min-width:52px;border:2px solid var(--ink);border-radius:999px;text-align:center;font-size:14px;background:#fff;padding:0 8px}
+.tl em{font-weight:700;flex:none;font-style:normal;font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;min-width:52px;border:1px solid var(--line);border-radius:999px;text-align:center;font-size:14px;background:#fff;padding:0 8px}
 /* criteria */
 .crit{display:grid;gap:10px}
-.crit>div{border:2px solid var(--ink);border-radius:14px;padding:10px 12px;background:#fff}
-.crit b{font-family:'Jua',sans-serif;font-weight:400;font-size:18px;display:block}
+.crit>div{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff}
+.crit b{font-family:'Noto Sans KR','Noto Sans CJK KR',sans-serif;font-weight:700;font-size:18px;display:block}
 .crit span{font-size:14.5px;color:var(--soft)}
 .tips{margin:12px 0 0;padding-left:20px;font-size:14.5px;color:var(--soft)}
 .tips li{margin:3px 0}
 /* no-go */
 .no{border-color:var(--ink);background:var(--redbg)}
 .pairs{display:grid;gap:10px;margin-top:4px}
-.pair{background:#fff;border:2px solid var(--ink);border-radius:14px;overflow:hidden}
+.pair{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .pair div{padding:8px 12px;font-size:14.5px}
 .pair .x{background:var(--redbg)}
 .pair .x::before{content:"✕ ";font-weight:700;color:var(--coral)}
 .pair .o::before{content:"○ ";font-weight:700;color:var(--teal)}
-.pair .o{border-top:2px dashed var(--ink)}
+.pair .o{border-top:1px dashed var(--line2)}
 .warn{margin:0 0 12px;font-weight:500}
 .note{margin-top:30px;font-size:13px;color:var(--soft);text-align:center}
+</style><style id="theme-c">
+:root{--paper:#F8F7F4;--dots:transparent;--ink:#1F2826;--soft:#4F5B58;--mute:#6B7572;--card:rgba(255,255,255,.8);--coral:#2F5D57;--amber:#ECE7DC;--teal:#3F6E68;--navy:#34425C;--sage:#DCE6E2;--cream:#F9F8F5;--redbg:#F3E6E2;
+  --line:rgba(31,40,38,.12);--line2:rgba(31,40,38,.28);--sh:0 1px 0 rgba(255,255,255,.7) inset,0 10px 28px rgba(35,48,46,.10);--sh-s:0 2px 8px rgba(35,48,46,.08);--sh-h:0 1px 0 rgba(255,255,255,.7) inset,0 16px 36px rgba(35,48,46,.16)}
+body{background:radial-gradient(ellipse 80% 70% at 60% 25%,#FFFFFF 0%,#F8F7F4 55%,#EFEDE8 100%) fixed!important;font-family:'Noto Sans KR','Noto Sans CJK KR',system-ui,sans-serif}
+h1{letter-spacing:-.02em}
 </style></head><body><main>
 <a class="back" href="index.html">← 홈</a>
 <h1>면접 당일 치트시트</h1>
