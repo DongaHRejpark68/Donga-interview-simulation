@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>면접 당일 치트시트 · 면접관 훈련소</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942;--teal:#1F8A70;--navy:#27415B;--cream:#FFF4D2;--redbg:#FCE3DC}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:22px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:720px;margin:0 auto}
+a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(30px,8vw,44px);margin:20px 0 4px;line-height:1.15}
+.lead{margin:0 0 16px;color:var(--soft)}
+.jump{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px 8px;-webkit-overflow-scrolling:touch}
+.jump a{flex:none;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:15px;border:3px solid var(--ink);border-radius:999px;padding:0 13px;background:var(--card)}
+section{margin-top:26px;scroll-margin-top:12px}
+h2{font-family:'Jua',sans-serif;font-weight:400;font-size:25px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h2 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:18px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:16px 16px}
+.card p{margin:0}
+.muted{color:var(--soft);font-size:14px}
+/* flow */
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flow li{display:flex;gap:12px;align-items:flex-start}
+.flow .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);font-family:'Jua',sans-serif;display:flex;align-items:center;justify-content:center;font-size:15px}
+.flow b{font-family:'Jua',sans-serif;font-weight:400;font-size:18px}
+.flow span{display:block;color:var(--soft);font-size:14.5px;line-height:1.45}
+/* time bar */
+.tb{display:flex;height:44px;border:3px solid var(--ink);border-radius:14px;overflow:hidden;margin:6px 0 12px}
+.tb div{display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;font-size:13px;color:var(--ink);border-right:2px solid var(--ink);min-width:0}
+.tb div:last-child{border-right:0}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14.5px}
+.tl li{display:flex;gap:10px;align-items:baseline}
+.tl em{flex:none;font-style:normal;font-family:'Jua',sans-serif;min-width:52px;border:2px solid var(--ink);border-radius:999px;text-align:center;font-size:14px;background:#fff;padding:0 8px}
+/* criteria */
+.crit{display:grid;gap:10px}
+.crit>div{border:2px solid var(--ink);border-radius:14px;padding:10px 12px;background:#fff}
+.crit b{font-family:'Jua',sans-serif;font-weight:400;font-size:18px;display:block}
+.crit span{font-size:14.5px;color:var(--soft)}
+.tips{margin:12px 0 0;padding-left:20px;font-size:14.5px;color:var(--soft)}
+.tips li{margin:3px 0}
+/* no-go */
+.no{border-color:var(--ink);background:var(--redbg)}
+.pairs{display:grid;gap:10px;margin-top:4px}
+.pair{background:#fff;border:2px solid var(--ink);border-radius:14px;overflow:hidden}
+.pair div{padding:8px 12px;font-size:14.5px}
+.pair .x{background:var(--redbg)}
+.pair .x::before{content:"✕ ";font-weight:700;color:var(--coral)}
+.pair .o::before{content:"○ ";font-weight:700;color:var(--teal)}
+.pair .o{border-top:2px dashed var(--ink)}
+.warn{margin:0 0 12px;font-weight:500}
+.note{margin-top:30px;font-size:13px;color:var(--soft);text-align:center}
+</style></head><body><main>
+<a class="back" href="index.html">← 홈</a>
+<h1>면접 당일 치트시트</h1>
+<p class="lead">면접 직전, 한 번만 훑어보세요.</p>
+<nav class="jump" aria-label="바로가기"><a href="#time">시간 배분</a><a href="#flow">진행 흐름</a><a href="#crit">평가 기준</a><a href="#nogo">하면 안 되는 질문·반응</a></nav>
+
+<section id="time"><h2><i>1</i>시간 배분</h2>
+<div class="card">
+<p class="muted">지원자 1명 30분 기준 예시예요.</p>
+<div class="tb" role="img" aria-label="입실 2분, 자기소개 3분, 이력서 확인 8분, 직무·인성 질문 10분, 마무리 4분, 평가 기록 3분">
+<div style="flex:2;background:#E7EFE6">2</div><div style="flex:3;background:var(--cream)">3</div><div style="flex:8;background:#F9D9CF">8</div><div style="flex:10;background:#D6DEF5">10</div><div style="flex:4;background:var(--amber)">4</div><div style="flex:3;background:#CFE0D4">3</div></div>
+<ul class="tl">
+<li><em>2분</em>입실 · 인사 · 분위기 풀기</li>
+<li><em>3분</em>1분 자기소개와 첫 질문</li>
+<li><em>8분</em>이력서 기반 사실 확인</li>
+<li><em>10분</em>직무·인성 질문과 꼬리 질문</li>
+<li><em>4분</em>지원자 질문 · 마지막 한마디</li>
+<li><em>3분</em>평가 기록 (지원자 퇴실 후 바로)</li>
+</ul></div></section>
+
+<section id="flow"><h2><i>2</i>진행 흐름</h2>
+<div class="card"><ol class="flow">
+<li><span class="n">1</span><div><b>인사하고 편하게 시작해요</b><span>이름을 확인하고, 긴장을 풀어 주는 한마디를 건네요.</span></div></li>
+<li><span class="n">2</span><div><b>1분 자기소개</b><span>핵심이 압축됐는지, 직무와 연결되는 경험이 나오는지 들어요.</span></div></li>
+<li><span class="n">3</span><div><b>이력서·자소서 확인</b><span>서류에서 못 본 것, 공백·전공·경력 같은 사실을 확인해요.</span></div></li>
+<li><span class="n">4</span><div><b>직무·인성 질문</b><span>답이 막연하면 “그때 구체적으로 어떻게 하셨어요?”로 이어 물어요.</span></div></li>
+<li><span class="n">5</span><div><b>마지막 한마디</b><span>하고 싶은 말을 묻고, 길어지면 시간을 보며 예의 바르게 정리해요.</span></div></li>
+<li><span class="n">6</span><div><b>바로 평가 기록</b><span>기억이 흐려지기 전에 점수와 근거 한 줄을 남겨요.</span></div></li>
+</ol></div></section>
+
+<section id="crit"><h2><i>3</i>평가 기준</h2>
+<div class="card">
+<div class="crit">
+<div><b>직무적합도</b><span>직무와 이어지는 경험·역량·전공이 있는지, 맡을 업무를 이해하는지 봐요.</span></div>
+<div><b>조직적합도</b><span>팀의 인재상과 맞는지, 협업하고 조율하는 태도가 있는지 봐요.</span></div>
+<div><b>답변의 구체성</b><span>상황 → 행동 → 결과로 설명하는지, 막연한 말에 그치지 않는지 봐요.</span></div>
+</div>
+<ul class="tips">
+<li><b>점수의 근거를 한 줄로</b> 남겨요. “좋음”보다 “○○ 사례로 △△을 보여 줌”이 좋아요.</li>
+<li><b>첫인상</b>이나 한 가지 장점에 점수가 끌려가지 않게 주의해요.</li>
+<li>앞 지원자와 비교하기보다 <b>같은 기준</b>으로 평가해요.</li>
+<li>답이 막연하면 바로 감점하지 말고, <b>한 번 더 물어보고</b> 판단해요.</li>
+</ul></div></section>
+
+<section id="nogo"><h2><i>4</i>하면 안 되는 질문·반응</h2>
+<div class="card no">
+<p class="warn">직무와 관계없는 개인 정보는 묻지 않아요. 대화 중 자연스럽게 나오는 말도 조심해요.</p>
+<div class="pairs">
+<div class="pair"><div class="x">나이가 어떻게 되세요? / 몇 년생이세요?</div><div class="o">입사 후 어떤 점을 기대하는지, 업무 경험 중심으로 물어요.</div></div>
+<div class="pair"><div class="x">결혼은 하셨어요? 결혼·출산 계획은요?</div><div class="o">근무 시간·출장·야근 등 직무 조건에 가능한지 모두에게 같게 물어요.</div></div>
+<div class="pair"><div class="x">부모님은 무슨 일을 하세요? 가족 관계는요?</div><div class="o">일에 대한 가치관과 본인이 해 온 경험을 물어요.</div></div>
+<div class="pair"><div class="x">고향이 어디세요? 어디 사세요?</div><div class="o">통근 가능 여부 등 근무에 필요한 사항만 확인해요.</div></div>
+<div class="pair"><div class="x">종교·정치 성향, 외모·키·몸무게 이야기</div><div class="o">직무 역량과 태도에 대한 질문으로 바꿔요.</div></div>
+<div class="pair"><div class="x">“정말 좋은 답변이에요. 걱정 안 하셔도 될 것 같아요.” (합격 신호)</div><div class="o">고개를 끄덕이며 중립을 지키고, “잘 들었습니다”로 이어 가요.</div></div>
+<div class="pair"><div class="x">“그건 틀렸어요. 제 경험으로는…” (반박·가르치기)</div><div class="o">의견이 달라도 메모만 해 두고, 근거를 더 물어봐요.</div></div>
+<div class="pair"><div class="x">지친 표정, 팔짱, 한숨</div><div class="o">입장 전에 표정을 점검하고, 면접 중에는 눈을 맞추며 들어요.</div></div>
+</div>
+</div></section>
+
+<p class="note">일반적인 예시예요. 우리 회사의 실제 평가표와 면접 시간에 맞춰 수정될 수 있어요. 참고: 원티드랩 블로그 면접관 가이드 1·2(내용을 요약해 다시 정리했어요).</p>
+</main></body></html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>이런 문항으로 지원자를 만나요 · 면접관 훈련소</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942;--teal:#1F8A70;--navy:#27415B;--cream:#FFF4D2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:980px;margin:0 auto}
+a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+.k{display:inline-block;margin-top:26px;background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:0 12px;font-family:'Jua',sans-serif;font-size:15px}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(30px,5.5vw,46px);margin:8px 0 6px;line-height:1.15;text-wrap:balance}
+.lead{margin:0 0 20px;color:var(--soft);font-size:17px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.search{flex:1;min-width:200px;max-width:360px;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 16px}
+.search:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
+.cnt{color:var(--soft);font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.tab{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:3px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tab small{font-family:'Noto Sans KR',sans-serif;font-size:12px;margin-left:4px;color:var(--soft)}
+.tab[aria-selected="true"]{background:var(--ink);color:#FFF6E3;transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tab[aria-selected="true"] small{color:var(--amber)}
+.tab:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
+.panel{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:18px}
+.intro{margin:0 0 14px;color:var(--soft)}
+.tip{background:var(--ink);color:#FFF6E3;border-radius:16px;padding:10px 16px;margin:0 0 16px;font-size:14.5px}
+.tip b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:17px;margin-right:6px}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.q{border:3px solid var(--ink);border-radius:18px;background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.co{font-family:'Jua',sans-serif;font-size:15px;background:var(--amber);border:2px solid var(--ink);border-radius:999px;padding:0 12px}
+.yr,.len,.ct{font-size:12.5px;border:2px solid var(--ink);border-radius:999px;padding:0 9px;background:var(--cream)}
+.len{background:#D6DEF5}
+.ct{background:#CFE0D4}
+.q p{margin:0;font-size:15px;overflow-wrap:anywhere}
+.empty{padding:20px;text-align:center;color:var(--soft)}
+.next{margin-top:26px;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:14px 18px;color:var(--soft);font-size:14.5px}
+.next a{color:var(--ink);font-weight:700}
+.sh{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;margin:22px 0 10px;display:flex;gap:8px;align-items:center}
+.sh em{font-style:normal;font-family:'Noto Sans KR',sans-serif;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:0 10px;background:var(--cream)}
+.note2{margin:0 0 12px;font-size:13.5px;color:var(--soft)}
+.inds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.ind-b{font-family:'Jua',sans-serif;font-size:14px;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 12px;cursor:pointer}
+.ind-b small{font-family:'Noto Sans KR',sans-serif;font-size:11.5px;color:var(--soft);margin-left:4px}
+.ind-b[aria-pressed="true"]{background:var(--ink);color:#FFF6E3}
+.ind-b[aria-pressed="true"] small{color:var(--amber)}
+.ind-b:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.ind{font-size:12.5px;border:2px solid var(--ink);border-radius:999px;padding:0 9px;background:#F9D9CF}
+.q.r{background:#FFFDF6}
+.src{align-self:flex-start;font-size:13px;color:var(--navy);font-weight:700}
+.insight{margin-top:26px;background:var(--ink);color:#FFF6E3;border-radius:20px;padding:16px 18px}
+.insight h3{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;color:var(--amber);margin:0 0 8px}
+.insight ul{margin:0;padding-left:20px}
+.insight li{margin:6px 0;font-size:14.5px}
+.ovw{margin-top:34px}
+.ovw>h2{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(24px,4vw,32px);margin:0 0 4px}
+.ovw .sub{margin:0 0 14px;color:var(--soft);font-size:14.5px}
+.ovg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.ovc{background:#FFFDF6;border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:14px 16px;min-width:0}
+.ovc h3{font-family:'Jua',sans-serif;font-weight:400;font-size:19px;margin:0 0 6px}
+.ovc p{margin:0;font-size:14px;color:var(--soft)}
+.ovc .n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;border:2px solid var(--ink);align-items:center;justify-content:center;font-family:'Jua',sans-serif;margin-right:6px;font-size:15px}
+.take{margin-top:20px;background:var(--cream);border:3px dashed var(--ink);border-radius:18px;padding:14px 18px}
+.take h3{font-family:'Jua',sans-serif;font-weight:400;font-size:20px;margin:0 0 6px}
+.take ul{margin:0;padding-left:20px;font-size:14.5px}
+.take li{margin:4px 0}
+.caveat{margin-top:14px;font-size:13px;color:var(--soft)}
+</style></head><body><main>
+<a class="back" href="peek.html">← 질문 엿보기</a>
+<span class="k" style="display:block;width:fit-content">자기소개서 문항</span>
+<h1>이런 문항으로 지원자를 만나요</h1>
+<p class="lead">다른 회사에서 실제로 쓴 자기소개서 문항을 유형별로 모았어요. 우리 직무에 맞는 문항을 고를 때 참고해 보세요.</p>
+<div class="bar"><input class="search" id="q" type="search" placeholder="회사·키워드 검색 (예: 협업, 현대)" aria-label="문항 검색"><span class="cnt" id="cnt"></span></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel"></div>
+<section class="ovw" aria-labelledby="ovh">
+<h2 id="ovh">한눈에 보는 최근 동향</h2>
+<p class="sub">2025~2026년 공고를 조사해 정리한 흐름이에요.</p>
+<div class="ovg">
+<div class="ovc"><h3><span class="n">1</span>글은 짧고 핵심만</h3><p>지원동기 문항이 삼성 700자, 포스코DX 600자, 현대그룹 500자처럼 짧은 곳이 많아요. 핵심만 압축해 쓰게 해요.</p></div>
+<div class="ovc"><h3><span class="n">2</span>동기는 이 회사만의 맥락으로</h3><p>지원동기는 거의 모든 곳의 1번 문항이지만, 회사의 슬로건·사업과 연결하거나 “다른 회사가 아닌 이 회사”를 묻는 식으로 구체화돼요.</p></div>
+<div class="ovc"><h3><span class="n">3</span>역량은 직접 정의하고 증명</h3><p>가장 중요한 역량을 지원자가 직접 고르거나(현대차·한화오션), 직무를 본인만의 방식으로 정의하게(CJ ENM) 해요.</p></div>
+<div class="ovc"><h3><span class="n">4</span>성공보다 실패와 과정</h3><p>“예상치 못한 어려움이나 실패에도 끝까지 시도한 경험”처럼 과정을 묻는 질문이 보여요. 실패 이후의 회복은 AI로 꾸미기 어렵다는 평가가 있어요.</p></div>
+<div class="ovc"><h3><span class="n">5</span>AI는 문항이자 면접 과제</h3><p>LG전자·포스코DX는 AI 문항을 넣었고, SK하이닉스는 자소서 문항을 AI 활용 경험으로 대체했어요. 대기업 25곳 중 8곳(32%)이 AI 활용 역량을 평가에 반영해요.</p></div>
+<div class="ovc"><h3><span class="n">6</span>AI가 쓴 자소서, 변별이 어려워요</h3><p>취준생 상당수가 AI로 초안을 쓴다는 조사가 나오면서, 자소서만으로 변별하기 어렵다는 인사담당자의 말이 나와요. (2026.07 기사)</p></div>
+</div>
+<h2 style="margin-top:28px">업종별 특징</h2>
+<div class="ovg" style="margin-top:12px">
+<div class="ovc"><h3>🏭 제조·대기업</h3><p>직무 공통 문항을 쓰고, 지원동기·직무 적합·성장 중심이에요. 삼성은 사회 이슈 견해와 성장과정으로 가치관을, 현대그룹은 전공 수업·성적으로 지식을 확인해요.</p></div>
+<div class="ovc"><h3>📺 방송사</h3><p>직무별로 문항이 크게 달라요. PD는 기획안·콘텐츠 분석, 기자는 취재 기획, 아나운서는 편지 형식 등 “작업물형” 문항이 많아요.</p></div>
+<div class="ovc"><h3>📰 언론사</h3><p>회사의 사업과 한계를 분석·제안하게 해요. 한겨레는 “아쉬운 점과 보완 방안”, 서울신문은 문화사업 비교·분석, 동아일보는 사회 이슈 기반 사업 아이디어를 물어요.</p></div>
+<div class="ovc"><h3>🎬 콘텐츠·플랫폼</h3><p>취향과 몰입을 묻는 문항이 많아요. 카카오엔터는 “디깅하는 콘텐츠”를 묻고, 카카오는 직무마다 문항이 다르며 일하는 방식(“Why?”, 완성도)이 문항에 담겨요.</p></div>
+</div>
+<div class="take"><h3>우리 공고에 적용해 본다면</h3><ul>
+<li>문항 수와 글자 수를 줄이면 지원자도 평가자도 부담이 덜해요.</li>
+<li>“우리 직무에서 가장 중요한 역량이 무엇이라고 보는가”를 직접 쓰게 하는 문항을 넣어 볼 수 있어요.</li>
+<li>실패나 어려움 속에서 시도한 과정을 묻는 문항은 AI가 쓴 글과 사람이 쓴 글을 가르는 데 도움이 돼요.</li>
+<li>AI 관련 문항 1개를 넣고, 서류에서 확인이 부족한 부분은 면접 꼬리 질문으로 이어 가요.</li>
+</ul></div>
+<p class="caveat">조사 범위: 2025~2026년 공고 중심이에요. 2024년 공고는 충분히 확인하지 못했어요. 문항은 채용 정보 사이트(하이잡 등)와 언론 기사를 바탕으로 요지를 정리했고, 일부는 글자 수를 확인하지 못해 “미확인”으로 표시했어요. 대기업·방송사·언론사·콘텐츠 회사를 모두 포괄한 건 아니에요. 인사이트는 조사한 문항을 바탕으로 정리한 해석이에요.</p>
+</section>
+<p class="next">문항을 바꾸고 싶다면 <a href="step-2.html">02. 모집</a>에서 인사팀 매니저의 메일에 함께 알려 주세요. 요즘은 AI 관련 문항 하나를 넣는 것도 추천해요.</p>
+</main>
+<script>
+var C=[
+{n:"지원동기",d:"회사와 직무에 지원한 이유와 입사 후 목표를 묻는 문항이에요.",t:"회사·직무에 대한 이해와 진정성, 입사 후 계획의 구체성",q:[
+["우리은행 및 해당 부문에 지원한 동기와 입행 후 이루고 싶은 목표를 구체적으로 서술해 주세요.","우리은행","2025년 하반기","800자"],
+["직장으로 항공사를 선택하게 된 이유와 특히 대한항공에 지원하게 된 동기 및 입사 후 포부에 대해 구체적으로 서술하시오.","대한항공","2026년 상반기"],
+["지원 부문에서 근무하고 싶은 이유와 이를 위해 어떤 노력을 했는지 구체적으로 설명해 주세요.","우리은행","2025년 상반기"],
+["지원 분야를 선택한 이유에 대해 기술해 주세요.","현대자동차","2025년"],
+["본인이 당사에 적합하다고 생각하는 이유와 입사 후 이루고 싶은 꿈을 기재해 주세요.","현대오일뱅크","2025년"]]},
+{n:"직무역량",d:"지원 직무를 이해하고 있는지, 그 직무에 맞는 전문성과 경험이 있는지 묻는 문항이에요.",t:"직무 이해도와, 적합하다고 판단할 수 있는 근거(경험·전문지식)",q:[
+["지원한 직군에서 구체적으로 하고 싶은 일과 본인이 그 일을 남들보다 잘할 수 있는 차별화된 능력과 경험을 기술하시오","신세계 프라퍼티","2025년 하반기"],
+["지원 직무 관련 본인의 전문지식과 경험을 작성하고, 본인이 지원 직무에 적합한 사유를 삼성전자 제품과 서비스 사용 경험을 기반으로 기술하시기 바랍니다.","삼성전자 DX 부문","2025년"],
+["지원한 직무 관련 본인이 갖고 있는 전문지식/경험(심화전공, 프로젝트, 논문, 공모전 등)을 작성하고, 이를 바탕으로 본인이 지원 직무에 적합한 사유를 구체적으로 서술해 주시기 바랍니다.","삼성전자 DS 부문","2025년"],
+["지원 분야와 관련한 전문성 확보를 위해 노력한 경험에 대하여 기술","현대자동차","2025년"],
+["본인의 지원직무를 어떻게 이해하고 있는지 구체적으로 기술하고, 해당 분야에 본인이 적합하다고 판단할 수 있는 근거를 사례 및 경험을 바탕으로 기재해 주세요. (최소 500자, 최대 1,000자 입력가능)","현대모비스","2025년"],
+["본인이 지원 직무에서 경쟁력을 확보하기 위해 했던 노력에 대하여 작성해주세요.","대학내일","2025년"],
+["지원 직무와 관련하여 본인만의 독보적인 강점은 무엇이며, 본인의 핵심 역량을 발휘하여 성취를 이뤄냈던 경험을 최소 2개 이상 구체적으로 작성해 주시기 바랍니다. * [1개 강점 - 2개 사례] 혹은 [2개 강점 - 2개 사례] 구성으로 작성 가능합니다.","JYP","2026년"]]},
+{n:"지원동기 + 입사 후 포부",d:"지원 이유와 입사 후 목표를 한 문항에서 함께 묻는 유형이에요.",t:"지원 동기와 입사 후 목표가 서로 이어지는지",q:[
+["What drives you forward? 그 원동력이 현대자동차로 이어진 이유와, 입사 후 이루고 싶은 목표에 대해 기술해주세요.","현대자동차","2026년 상반기"],
+["카카오뱅크에 입사를 희망하게 된 구체적인 이유는 무엇이며, 입사 후 목표를 기술해 주세요.","카카오뱅크",""],
+["삼성전자를 지원한 이유와 입사 후 회사에서 이루고 싶은 꿈을 기술하십시오.","삼성전자",""]]},
+{n:"협력",d:"다른 사람과 협업해 공동의 목표를 이룬 경험을 묻는 문항이에요.",t:"협업 과정에서의 본인의 역할과 행동, 그리고 배운 점",q:[
+["팀워크를 발휘해 사람들을 연결하고 공동 목표 달성에 기여한 경험에 대해 서술해주세요. (구체적인 상황 / 사람들과의 관계(ex. 친구, 직장 동료 등) / 협조를 이끌어내기 위한 본인의 행동 / 행동의 결과와 느낀 점이 잘 드러나도록 작성해주세요.)","SK하이닉스","2025년"],
+["지원자님이 타인과 협력하여 활동한 경험은 무엇이며, 이를 통해 느낀점을 서술해주십시오. (구체적인 사례 중심으로 기술)","SK이노베이션","2025년"],
+["다른 사람들과 협업하여 공동의 목표를 달성한 경험과 해당 과정에서 본인은 어떠한 역할을 수행하였는지 기재해 주세요.","현대오일뱅크","2025년"],
+["공동의 목표를 달성하기 위해 다른 사람들과 힘을 합쳐 노력했던 경험을 구체적으로 기술하고, 그 경험을 통해 배운 점을 작성해 주세요.","현대모비스","2025년"],
+["집단 내에서 문제해결을 위해 협력을 이끌거나 조정한 경험을 제시하고, 그 과정에서 본인의 역할과 성과를 구체적으로 기술하시오.","농협중앙회","2025년"]]},
+{n:"도전·효율·창의·변화",d:"도전, 효율, 창의성, 변화처럼 특정 역량이 드러나는 경험을 묻는 문항이에요.",t:"목표를 세우고 노력한 과정, 어려움을 넘긴 방식, 새로운 시도와 그 결과",q:[
+["도전적인 목표를 세우고 성취하기 위해 끈질기게 노력한 경험에 대해 서술해 주세요. (목표와 목표 수립과정 / 수행 과정에서 부딪힌 어려움 / 목표 달성을 위한 구체적인 노력 / 노력의 결과와 느낀 점이 잘 드러나도록 작성해주세요.)","SK하이닉스","2025년"],
+["지원자님이 이루고 싶은 목표는 무엇이며, 이를 이루기 위한 현재 노력과 향후 계획을 서술해주십시오. (구체적인 사례 중심으로 기술)","SK이노베이션","2025년"],
+["목표를 달성하는 과정에서 힘들고 어려운 문제가 발생하였음에도 포기하지 않고 임무를 완수한 사례를 작성해 주세요.","현대모비스","2025년"],
+["기존 방식에서 벗어나 더 효율적인 프로세스를 도입했던 경험을 제시하고, 해당 경험이 농협에서 어떠한 긍정적인 영향을 미칠 수 있을지 기술하시오.","농협","2025년"],
+["달성하기 어렵다고 생각하는 높은 목표에 도전해서 그것을 위해 새로운 방식을 시도하여 결과를 만들어낸 경험을 기술해주세요.","CJ ENM","2026년"],
+["기존 방식에서 벗어나 새로운 시각이나 아이디어로 문제를 해결했거나, 의미있는 변화를 만들어낸 경험을 구체적으로 작성해 주시기 바랍니다.","JYP","2026년"],
+["주어진 환경에서 늘 새롭게 변화하고 성장하기 위해 노력한 구체적인 행동사례를 기술해 주십시오.","티캐스트","2025년"]]},
+{n:"자기소개",d:"지원자의 가치관, 강점, 업무 스타일을 직접 소개하게 하는 문항이에요.",t:"그 사람만의 가치관·강점과, 업무 스타일이 드러나는 구체적인 행동",q:[
+["지원자님은 어떤 사람인가요? 지원자님을 가장 잘 나타낼 수 있는 해시태그(#)를 포함하여, 남들과는 다른 특별한 가치관, 개성, 강점 등을 자유롭게 표현해주세요. (본 문항은 선택 문항입니다.) 해당 항목은 필수는 아니며, 해시태그는 최대 2개까지 작성해주세요. (예시) #멘토링전문가 #슈퍼태스커","SK하이닉스","2025년"],
+["자기 자신을 자유로운 형식으로 소개해주시기 바랍니다.","SK하이닉스","2025년"],
+["본인의 장/단점과 입사 후 장점은 어떻게 활용되고, 단점은 어떻게 보완 할 수 있겠는지를 기술하세요.","두산에너빌리티","2024년"],
+["본인이 살아오면서 가장 도전적이었거나 가장 인상 깊었던 경험을 기술하세요 (예. 프로젝트 및 공모전 경험, 학회/동아리 등 단체활동, 인턴/아르바이트 등 사회경험, 리더십 수행 경험, 역량개발 경험, 해외경험, 국내/외 봉사활동 등)","두산에너빌리티","2024년"],
+["본인의 업무 스타일을 가장 잘 나타낼 수 있는 경험을 선택하고 구체적인 행동사례를 기술해 주십시오.","티캐스트","2025년"]]}
+];
+(function(){
+  var by={};C.forEach(function(c){by[c.n]=c});
+  var motive={n:"지원동기 및 입사 후 포부",d:"회사와 직무에 지원한 이유, 그리고 입사 후 목표를 묻는 문항이에요.",t:"회사·직무에 대한 이해와 진정성, 지원 동기와 입사 후 목표가 이어지는지",q:by["지원동기"].q.concat(by["지원동기 + 입사 후 포부"].q)};
+  var coop=by["협력"];coop.n="협력 및 커뮤니케이션";coop.d="다른 사람과 협업하고 소통해 공동의 목표를 이룬 경험을 묻는 문항이에요.";coop.t="협업·소통 과정에서의 본인의 역할과 행동, 그리고 배운 점";
+  var sp=by["도전·효율·창의·변화"];sp.n="특정 역량(도전, 효율, 창의, 변화 등)";
+  var ai={n:"AI",d:"AI에 대한 이해나 AI를 활용한 경험을 묻는 문항이에요.",t:"AI를 업무 도구로 어떻게 쓰는지, 활용 방식과 판단 기준",q:[
+["전 직군에 'AI를 활용한 프로젝트·공모전·논문·연구·문제 해결 경험 등을 작성하라'","SK하이닉스","2026년","2000자"],
+["데이터·AI 등 디지털 도구를 활용해 문제를 해결·개선하거나, 새로운 방법으로 더 나은 결과를 만든 경험을 기술하라","LG전자","2026년"]]};
+  C=[by["자기소개"],motive,by["직무역량"],coop,sp,ai];
+})();
+var X={"R": {"자기소개": [{"c": "한화오션", "i": "대기업", "y": "2026 상반기", "n": "1,000자", "t": "성격의 장·단점과, 그것이 업무 환경·단체 활동에서 어떻게 나타나는지", "s": "https://www.haijob.co.kr/blog/2026-hanwha-ocean-firsthalf-recruit-cover-letter-guide"}, {"c": "현대모비스", "i": "대기업", "y": "2026 신입", "n": "1,000자", "t": "다른 지원자와 구별되는 강점과 보완할 약점을 사례와 함께", "s": "https://www.haijob.co.kr/blog/2026-hyundai-mobis-recruitment-cover-letter-guide"}, {"c": "현대그룹", "i": "대기업", "y": "2026 상반기", "n": "500자", "t": "지원 직무와 관련한 강점과 약점", "s": "https://www.haijob.co.kr/blog/?p=12539"}, {"c": "삼성전자 DX", "i": "대기업", "y": "2026 하반기", "n": "1,500자", "t": "현재의 나에게 가장 큰 영향을 준 사건·인물 중심의 성장과정 (작품 속 가상인물도 가능)", "s": "https://www.haijob.co.kr/blog/2026-samsung-electronics-dx-recruitment-cover-letter-guide/"}, {"c": "삼성전자 DX", "i": "대기업", "y": "2026 하반기", "n": "1,000자", "t": "최근 사회 이슈 중 중요하다고 생각하는 한 가지에 대한 본인의 견해", "s": "https://www.haijob.co.kr/blog/2026-samsung-electronics-dx-recruitment-cover-letter-guide/"}, {"c": "CJ올리브영", "i": "대기업", "y": "2025 상반기", "n": "800자", "t": "올리브영의 일하는 방식을 나타내는 키워드 중 나를 대변하는 키워드와 그 이유", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "카카오엔터테인먼트", "i": "콘텐츠·플랫폼", "y": "2026", "n": "500자", "t": "디깅(Digging)하는 콘텐츠", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "MBC", "i": "방송사", "y": "2025", "n": "600자", "t": "나만의 영상 채널을 기획한다면", "s": "https://www.haijob.co.kr/blog/2025-mbc-recruit-jaseo-guide"}, {"c": "JTBC(중앙일보 공채)", "i": "방송사", "y": "2025", "n": "미확인", "t": "직무별로 달라요: 기자는 \"기자는 [ ]다\" 빈칸 채우기와 이유, 아나운서는 10년 뒤의 나에게 보내는 편지, 경영 직무는 한 문장으로 표현한 차별화된 강점과 이유", "s": "https://www.haijob.co.kr/posting/8251"}, {"c": "SBS 스튜디오S·프리즘", "i": "방송사", "y": "2025", "n": "미확인", "t": "인생에서 최악의 결정과 배운 점, 그것이 결정 기준과 업무에 미칠 영향", "s": "https://www.haijob.co.kr/posting/7957"}], "지원동기 및 입사 후 포부": [{"c": "삼성전자 DX", "i": "대기업", "y": "2026 하반기", "n": "700자", "t": "지원 이유와 입사 후 이루고 싶은 목표", "s": "https://www.haijob.co.kr/blog/2026-samsung-electronics-dx-recruitment-cover-letter-guide/"}, {"c": "현대자동차", "i": "대기업", "y": "2025.10", "n": "1,000자", "t": "해당 분야 지원 동기와 입사 후 현대자동차에서 이루고 싶은 \"성장\"", "s": "https://www.haijob.co.kr/blog/2025-hyundai-motor-recruit-october-cover-letter-guide"}, {"c": "현대모비스", "i": "대기업", "y": "2026 신입", "n": "1,000자", "t": "지원한 이유와 입사 후 이루고 싶은 목표", "s": "https://www.haijob.co.kr/blog/2026-hyundai-mobis-recruitment-cover-letter-guide"}, {"c": "LG전자", "i": "대기업", "y": "2025 하반기", "n": "1,000자", "t": "직무 관련 경험과 강점을 바탕으로 한 지원동기, 입사 후 활용 방안과 향후 계획", "s": "https://www.haijob.co.kr/blog/?p=9927"}, {"c": "한화오션", "i": "대기업", "y": "2026 상반기", "n": "1,000자", "t": "지원 동기와, \"Global Ocean Solution Provider\"로 도약하는 데 본인이 기여할 수 있는 점", "s": "https://www.haijob.co.kr/blog/2026-hanwha-ocean-firsthalf-recruit-cover-letter-guide"}, {"c": "포스코DX", "i": "대기업", "y": "2026 하반기", "n": "600자", "t": "지원하게 된 계기와 해당 분야에 관심을 갖게 된 이유", "s": "https://www.haijob.co.kr/blog/2026-posco-dx-recruitment-cover-letter-guide/"}, {"c": "현대그룹", "i": "대기업", "y": "2026 상반기", "n": "500자", "t": "그 직무를 선택한 이유와, 입사 후 기여하고 성장하고 싶은 모습", "s": "https://www.haijob.co.kr/blog/?p=12539"}, {"c": "카카오뱅크", "i": "콘텐츠·플랫폼", "y": "2026", "n": "1,000자", "t": "입사를 희망하게 된 구체적 이유와 입사 후 목표", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2026 하반기", "n": "미확인", "t": "지원한 회사·직무에 대한 동기. 관심 계기, \"다른 회사가 아닌 이 회사\"여야 하는 이유, 꾸준한 노력 경험까지 포함", "s": "https://www.haijob.co.kr/posting/13760"}, {"c": "KBS", "i": "방송사", "y": "2026", "n": "800자·40줄", "t": "지원 동기·직무 선택 이유·핵심 역량, 그리고 \"뉴미디어 시대에 KBS가 버려야 할 것과 지켜야 할 것\"", "s": "https://www.haijob.co.kr/blog/2026-kbs-recruitment-cover-letter-guide/"}, {"c": "한겨레", "i": "언론사", "y": "2026", "n": "미확인", "t": "한겨레 지원 동기", "s": "https://www.haijob.co.kr/posting/12731"}, {"c": "서울신문", "i": "언론사", "y": "2025 하반기", "n": "1,000자", "t": "미디어경영(신사업) 지원 동기와 핵심 역량, 이를 발휘한 구체적 사례", "s": "https://www.haijob.co.kr/blog/2025-seoul-newspaper-recruit-secondhalf-cover-letter-guide"}, {"c": "동아일보", "i": "언론사", "y": "2026", "n": "800자", "t": "지원 동기와 다른 지원자와 구별되는 강점 (직무별 공통)", "s": "https://www.haijob.co.kr/blog/2026-donga-ilbo-recruitment-cover-letter-guide"}], "직무역량": [{"c": "삼성전자 DX", "i": "대기업", "y": "2026 하반기", "n": "1,000자", "t": "직무 관련 전문지식·경험과, 삼성전자 제품·서비스 사용 경험을 바탕으로 한 직무 적합 사유", "s": "https://www.haijob.co.kr/blog/2026-samsung-electronics-dx-recruitment-cover-letter-guide/"}, {"c": "삼성디스플레이", "i": "대기업", "y": "2025 상반기", "n": "1,000자", "t": "전공 기반 역량이 직무에 적합한 이유를 구체적 사례로", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "현대자동차", "i": "대기업", "y": "2025.10", "n": "1,000자", "t": "업무에 가장 중요한 역량을 고르고 그 이유, 그 역량을 키우기 위한 노력", "s": "https://www.haijob.co.kr/blog/2025-hyundai-motor-recruit-october-cover-letter-guide"}, {"c": "현대모비스", "i": "대기업", "y": "2026 신입", "n": "1,000자", "t": "직무에 필요한 역량이 무엇이라 보는지와, 이를 갖추기 위한 노력·경험", "s": "https://www.haijob.co.kr/blog/2026-hyundai-mobis-recruitment-cover-letter-guide"}, {"c": "한화오션", "i": "대기업", "y": "2026 상반기", "n": "1,000자", "t": "직무 수행에 가장 중요한 역량과, 이를 준비하기 위한 노력", "s": "https://www.haijob.co.kr/blog/2026-hanwha-ocean-firsthalf-recruit-cover-letter-guide"}, {"c": "현대그룹", "i": "대기업", "y": "2026 상반기", "n": "500자", "t": "직무 관련 역량과 경험(교내활동·공모전·학회·수업). 전공 수업 3과목과 성적, 활용 방안도 별도 문항", "s": "https://www.haijob.co.kr/blog/?p=12539"}, {"c": "포스코DX", "i": "대기업", "y": "2026 하반기", "n": "600자", "t": "해당 분야에서 타인과 차별화될 수 있는 전문역량", "s": "https://www.haijob.co.kr/blog/2026-posco-dx-recruitment-cover-letter-guide/"}, {"c": "롯데이노베이트", "i": "대기업", "y": "2026", "n": "300~700자", "t": "지식·기술을 지원 직무에 어떻게 적용할지", "s": "https://www.haijob.co.kr/blog/2026-lotte-innovate-recruitment-cover-letter-guide/"}, {"c": "카카오뱅크", "i": "콘텐츠·플랫폼", "y": "2026", "n": "1,000자", "t": "차별화된 역량·기술을 근거로 한 직무 적합 이유", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2025 하반기", "n": "1,000자", "t": "지원 직무를 잘 수행할 수 있는 이유. 직무에 대한 본인만의 정의를 함께", "s": "https://www.haijob.co.kr/blog/2025-cj-enm-entertainment-recruit-secondhalf-cover-letter-guide"}, {"c": "KBS", "i": "방송사", "y": "2026", "n": "800자·40줄", "t": "직무별 기획형 문항. 예) PD는 인상 깊은 콘텐츠의 선정 이유와 아쉬운 점을 보완한 기획안, 기자는 관심 취재 분야와 핵심 이슈 리포트 기획안", "s": "https://www.haijob.co.kr/blog/2026-kbs-recruitment-cover-letter-guide/"}, {"c": "MBC", "i": "방송사", "y": "2025", "n": "1,200자", "t": "지원 분야와 관련해 준비한 경험 2~3가지", "s": "https://www.haijob.co.kr/blog/2025-mbc-recruit-jaseo-guide"}, {"c": "SBS", "i": "방송사", "y": "2025", "n": "미확인", "t": "제약 없이 촬영할 수 있다면 담고 싶은 대상과 의도, 콘텐츠 제목(교양PD). 지상파·OTT별 예능 기획안(예능PD)", "s": "https://www.haijob.co.kr/posting/7957"}, {"c": "서울신문", "i": "언론사", "y": "2025 하반기", "n": "1,000자", "t": "다른 언론사도 하는 문화사업을 비교·분석하고 차별화 전략이나 개선 방안 제시", "s": "https://www.haijob.co.kr/blog/2025-seoul-newspaper-recruit-secondhalf-cover-letter-guide"}, {"c": "동아일보", "i": "언론사", "y": "2026", "n": "800자", "t": "직무 필요 역량과 쌓은 경험, 사회 이슈를 바탕으로 한 사업·영업 아이디어(디지털사이니지), 청년층 관심을 반영한 수익 모델(마케팅 기획), 동아일보 문화·스포츠 사업 분석과 제안(사업 기획)", "s": "https://www.haijob.co.kr/blog/2026-donga-ilbo-recruitment-cover-letter-guide"}, {"c": "한겨레", "i": "언론사", "y": "2026", "n": "미확인", "t": "지원 직무에 필요한 역량과 준비 과정, 한겨레의 아쉬운 점과 보완 방안", "s": "https://www.haijob.co.kr/posting/12731"}], "협력 및 커뮤니케이션": [{"c": "SK하이닉스", "i": "대기업", "y": "2025 상반기", "n": "600자", "t": "팀워크로 사람들을 연결해 공동 목표에 기여한 경험", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "GS에너지", "i": "대기업", "y": "2025 상반기", "n": "700자", "t": "팀이나 동료의 성공에 기여한 구체적 경험", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2025", "n": "700자", "t": "가장 성공적이었던 팀워크 경험", "s": "https://www.haijob.co.kr/blog/2025-cj-enm-entertainment-recruit-secondhalf-cover-letter-guide"}, {"c": "카카오 Product Design", "i": "콘텐츠·플랫폼", "y": "2026", "n": "1,000자", "t": "팀 프로젝트에서 의견 충돌이 있었던 경험과 해결 과정", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "MBC", "i": "방송사", "y": "2025", "n": "600자", "t": "비판적 피드백을 받은 경험", "s": "https://www.haijob.co.kr/blog/2025-mbc-recruit-jaseo-guide"}, {"c": "SBS 스튜디오S", "i": "방송사", "y": "2025", "n": "미확인", "t": "협업이 어려운 유형의 사람과 관계를 푸는 방법, 공동 목표를 위해 할 역할", "s": "https://www.haijob.co.kr/posting/7957"}, {"c": "KBS 콘텐츠전략", "i": "방송사", "y": "2026", "n": "800자·40줄", "t": "제한된 자원 중 하나를 선택해야 했던 경험에서 우선순위 기준을 세워 타인을 설득한 사례", "s": "https://www.haijob.co.kr/blog/2026-kbs-recruitment-cover-letter-guide/"}, {"c": "동아일보", "i": "언론사", "y": "2026", "n": "800자", "t": "협업 프로젝트의 성과와 본인의 구체적 역할(마케팅 기획), 협업 결과·노력과 갈등을 다룬 방법(사업 기획)", "s": "https://www.haijob.co.kr/blog/2026-donga-ilbo-recruitment-cover-letter-guide"}], "특정 역량(도전, 효율, 창의, 변화 등)": [{"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2025 상·하반기", "n": "700자", "t": "목표를 위해 새롭게 시도하고 도전한 경험, 강하게 몰입했던 경험", "s": "https://www.haijob.co.kr/blog/2025-cj-enm-entertainment-recruit-secondhalf-cover-letter-guide"}, {"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2026 하반기", "n": "미확인", "t": "과제 중 예상치 못한 어려움이나 실패를 겪고도 결과를 만들려 끝까지 시도한 경험", "s": "https://www.haijob.co.kr/posting/13760"}, {"c": "SK하이닉스", "i": "대기업", "y": "2025 상반기", "n": "600자", "t": "도전적인 목표를 끈질기게 추구한 경험과 결과", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "GS에너지", "i": "대기업", "y": "2025 상반기", "n": "500자", "t": "아이디어를 현실로 만든 과정과 결과, 어려움을 극복해 목표를 이룬 구체적 경험", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "GS칼텍스", "i": "대기업", "y": "2025 상반기", "n": "1,500자", "t": "최근 어려웠던 문제를 해결한 경험(상황·어려움·접근·결과)", "s": "https://www.haijob.co.kr/blog/2025-spring-resume-questions-big-companies/"}, {"c": "LG전자", "i": "대기업", "y": "2025 하반기", "n": "1,000자", "t": "대학 시절을 포함해 마주한 어려운 과제를 극복한 경험과 배운 점", "s": "https://www.haijob.co.kr/blog/?p=9927"}, {"c": "카카오", "i": "콘텐츠·플랫폼", "y": "2026", "n": "1,000자", "t": "문제를 풀 때 \"Why?\"를 놓치지 않고 본질을 찾으려 했던 경험, \"이 정도면 충분하다\" 대신 완성도를 높이려 끝까지 몰입한 경험", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "현대그룹", "i": "대기업", "y": "2026 상반기", "n": "500자", "t": "그룹 인재상(도전·소통·창의) 중 나에게 맞는 하나를 골라 구체적 사례로", "s": "https://www.haijob.co.kr/blog/?p=12539"}, {"c": "롯데이노베이트", "i": "대기업", "y": "2026", "n": "300~700자", "t": "프로젝트를 완수하려 노력한 구체적 경험, 삶의 가치 하나와 회사에서의 실천 방안", "s": "https://www.haijob.co.kr/blog/2026-lotte-innovate-recruitment-cover-letter-guide/"}], "AI": [{"c": "SK하이닉스", "i": "대기업", "y": "2026 하반기", "n": "2,000자(앞서 받은 문항 기준)", "t": "기술사무직 신입은 자기소개서 문항을 없애고 AI 활용 프로젝트·연구·문제 해결 경험을 쓰게 해요. 11월 면접에서는 면접장 PC로 LLM을 써서 과제를 풀고 \"문제해결 PT\"까지 해요", "s": "https://v.daum.net/v/7EqzU9rNwv"}, {"c": "LG전자", "i": "대기업", "y": "2026 하반기", "n": "1,000자", "t": "상반기의 역경 극복 문항을 대신해 \"데이터·AI 등 디지털 도구로 문제를 해결·개선한 경험\"이 문항 2로 신설됐어요", "s": "https://community.linkareer.com/community/6426725"}, {"c": "포스코DX", "i": "대기업", "y": "2026 하반기", "n": "600자", "t": "생성형 AI 도구로 생산성을 높이거나 더 나은 결과물을 만든 경험. 2026 상반기부터 전 직무에 온라인 AI 역량평가도 도입했어요", "s": "https://www.haijob.co.kr/blog/2026-posco-dx-recruitment-cover-letter-guide/"}, {"c": "KBS IT", "i": "방송사", "y": "2026", "n": "800자·40줄", "t": "AI 도구 사용 경험(목적·노력·유용했던 점과 아쉬웠던 점)과 배우고 싶은 AI 도구·기술", "s": "https://www.haijob.co.kr/blog/2026-kbs-recruitment-cover-letter-guide/"}, {"c": "카카오 AI 서비스 기획", "i": "콘텐츠·플랫폼", "y": "2026", "n": "1,000자", "t": "AI 서비스 기획 직무 지원자의 열정·전문성을 보여주는 경험이나 프로젝트와 기여도", "s": "https://www.haijob.co.kr/blog/2026-kakao-group-recruit-cover-letter-guide"}, {"c": "CJ ENM", "i": "콘텐츠·플랫폼", "y": "2025 하반기", "n": "300자", "t": "AI 콘텐츠 제작 직무는 직무 관련 포트폴리오 URL을 필수로 제출", "s": "https://www.haijob.co.kr/blog/2025-cj-enm-entertainment-recruit-secondhalf-cover-letter-guide"}]}, "INS": {"자기소개": ["성격·강점·약점을 형용사가 아니라 “업무 환경과 팀 활동에서 어떻게 나타나는지”로 묻는 경향이 보여요. (한화오션, 현대모비스, 현대그룹)", "미디어·콘텐츠 회사는 지원자의 취향과 관점을 직접 꺼내게 해요. “디깅하는 콘텐츠”, “나만의 영상 채널”, “한 문장으로 표현한 강점”처럼 틀이 자유로운 문항이 많아요.", "삼성은 성장과정(1,500자)과 사회 이슈에 대한 견해를 별도 문항으로 둬서 가치관과 사고방식을 따로 봐요.", "“최악의 결정”, “비판적 피드백”처럼 실패와 약점을 묻는 문항이 방송사에서 눈에 띄어요. 정형화된 답이 나오기 어려운 질문이에요."], "지원동기 및 입사 후 포부": ["거의 모든 회사의 1번 문항이에요. 다만 “왜 지원했나”에서 끝나지 않고 입사 후 “성장”(현대차), “기여”(한화오션·현대그룹), “목표”(삼성·카카오뱅크)까지 한 문항에 묶는 구성이 주류예요.", "회사 고유의 맥락과 연결하라는 요구가 늘었어요. “다른 회사가 아닌 이 회사”(CJ ENM), 회사 슬로건에 기여할 점(한화오션), “KBS가 버려야 할 것과 지켜야 할 것”(KBS)처럼요.", "언론사는 지원 동기에 회사에 대한 비판적 시각을 더하기도 해요. 한겨레는 “아쉬운 점과 보완 방안”을, 서울신문은 사업 비교·분석을 함께 물어요.", "글자 수는 500~1,000자로 짧은 편이에요. 삼성 700자, 포스코DX 600자, 현대그룹 500자처럼 핵심만 압축해 쓰게 해요."], "직무역량": ["“직무를 어떻게 보는가”를 묻는 구조가 늘었어요. 현대차와 한화오션은 가장 중요한 역량을 직접 고르고 이유와 노력을 쓰게 하고, CJ ENM은 “직무에 대한 본인만의 정의”를 쓰게 해요.", "삼성전자는 제품·서비스 사용 경험을 근거로 직무 적합성을 쓰게 하고, 현대그룹은 전공 수업 3과목과 성적을 묻는 등 지식의 깊이를 직접 확인하는 문항이 있어요.", "방송사·언론사는 “기획안”을 요구해요. KBS PD 기획안, SBS 예능 기획안, 서울신문 사업 비교·분석, 동아일보 사회 이슈 기반 사업 아이디어처럼 실제 업무의 축소판을 써 보게 해요.", "직무 이해도가 결과물로 드러나는 문항은 AI로 초안을 쓰기 어려워서 변별력이 높다고 볼 수 있어요. (제 해석이에요)"], "협력 및 커뮤니케이션": ["협력 문항은 조사한 대기업 공통 문항에서는 따로 보이지 않았고, CJ ENM·SK하이닉스·GS에너지 등 일부에서 “가장 성공적인 팀워크” 형태로 나와요.", "“성공 사례”뿐 아니라 “갈등·충돌”(카카오 Product Design), “협업이 어려운 사람”(SBS), “비판적 피드백”(MBC)처럼 불편한 상황을 묻는 변형이 보여요.", "KBS 콘텐츠전략은 “제한된 자원 속 우선순위를 세워 설득한 경험”을 묻는 등, 협업을 의사결정과 설득의 문제로 확장해요.", "동아일보 사업기획 문항은 협업 결과와 함께 “갈등을 어떻게 다뤘는지”를 물어요."], "특정 역량(도전, 효율, 창의, 변화 등)": ["성공 경험보다 “실패·예상 밖 어려움 속에서 끝까지 시도한 과정”을 묻는 쪽이 보여요. (CJ ENM 2026, LG전자 역경극복, 카카오)", "카카오는 “Why?”, “완성도” 같은 회사의 일하는 방식을 문항에 그대로 넣어요. 현대그룹은 도전·소통·창의 중 하나를 지원자가 고르게 해서 가치 선택까지 봐요.", "“효율”, “창의”를 직접 묻는 문항은 드물고, “새롭게 시도”, “몰입”, “아이디어를 현실로”처럼 행동 중심 표현이 많아요.", "실패를 받아들이고 회복한 과정은 AI로 꾸미기 어려워서 변별에 도움이 된다는 평가가 있어요. (2026.07 기사)"], "AI": ["AI 문항은 “AI를 잘 아는지”보다 “AI로 문제를 어떻게 풀었는지”를 물어요. SK하이닉스는 AI 숙련도보다 AI를 활용한 문제 해결 능력을 본다고 해요.", "도입 방식은 세 가지로 나뉘어요. ① 문항 신설·교체(LG전자, 포스코DX) ② 자기소개서 문항 자체를 AI 활용 경험으로 대체(SK하이닉스) ③ 직무 한정 문항(KBS IT, 카카오 AI 서비스 기획, CJ ENM AI 콘텐츠)", "이데일리 조사로는 대기업 25곳 중 8곳(32%)이 이미 AI 활용 역량을 채용 평가에 반영하고 있고, 3곳이 도입을 검토 중이라고 해요. (2026.08 기사)", "서류에서 끝나지 않고 면접으로 이어져요. SK하이닉스는 면접장에서 LLM으로 과제를 풀고 발표(문제해결 PT)하게 하고, 포스코DX는 온라인 AI 역량평가를 도입했어요."]}};
+var INDS=["전체","대기업","언론사","방송사","콘텐츠·플랫폼"];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+var tabs=document.getElementById('tabs'),panel=document.getElementById('panel'),cnt=document.getElementById('cnt'),inp=document.getElementById('q'),cur=0,curInd="전체";
+C.forEach(function(c){c.r=X.R[c.n]||[];c.ins=X.INS[c.n]||[]});
+var total=C.reduce(function(a,c){return a+c.q.length+c.r.length},0);
+tabs.innerHTML=C.map(function(c,i){return '<button class="tab" role="tab" type="button" data-i="'+i+'">'+esc(c.n)+'<small>'+(c.q.length+c.r.length)+'</small></button>'}).join('');
+function card(x,cat){
+  return '<li class="q"><div class="meta">'+(x[1]?'<span class="co">'+esc(x[1])+'</span>':'')+(x[2]?'<span class="yr">'+esc(x[2])+'</span>':'')+(x[3]?'<span class="len">'+esc(x[3])+'</span>':'')+(cat?'<span class="ct">'+esc(cat)+'</span>':'')+'</div><p>'+esc(x[0])+'</p></li>';
+}
+function rcard(x,cat){
+  return '<li class="q r"><div class="meta"><span class="co">'+esc(x.c)+'</span><span class="ind">'+esc(x.i)+'</span><span class="yr">'+esc(x.y)+'</span><span class="len">'+esc(x.n)+'</span>'+(cat?'<span class="ct">'+esc(cat)+'</span>':'')+'</div><p>'+esc(x.t)+'</p><a class="src" href="'+esc(x.s)+'" target="_blank" rel="noopener">출처 보기 ↗</a></li>';
+}
+function render(){
+  var v=inp.value.trim().toLowerCase();
+  if(v){
+    var hits=[];
+    C.forEach(function(c){
+      c.q.forEach(function(x){if((x.join(' ')+' '+c.n).toLowerCase().indexOf(v)>-1)hits.push(card(x,c.n))});
+      c.r.forEach(function(x){if((x.c+' '+x.i+' '+x.y+' '+x.t+' '+c.n).toLowerCase().indexOf(v)>-1)hits.push(rcard(x,c.n))});
+    });
+    tabs.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected','false')});
+    cnt.textContent='검색 결과 '+hits.length+'개';
+    panel.innerHTML=hits.length?'<ul class="list">'+hits.join('')+'</ul>':'<p class="empty">맞는 문항이 없어요. 다른 키워드로 찾아보세요.</p>';
+    return;
+  }
+  var c=C[cur];
+  tabs.querySelectorAll('.tab').forEach(function(b,j){b.setAttribute('aria-selected',j===cur?'true':'false')});
+  cnt.textContent='전체 '+total+'개 문항';
+  var h='<p class="intro">'+esc(c.d)+'</p><div class="tip"><b>이런 걸 봐요</b>'+esc(c.t)+'</div>';
+  if(c.q.length){h+='<h3 class="sh">받은 문항 예시 <em>'+c.q.length+'</em></h3><ul class="list">'+c.q.map(function(x){return card(x)}).join('')+'</ul>'}
+  var rs=c.r.filter(function(x){return curInd==="전체"||x.i===curInd});
+  h+='<h3 class="sh">최근 문항 조사 <em>2025~2026</em></h3><p class="note2">대기업과 방송·언론·콘텐츠 회사의 최근 공고에서 찾았어요. 문항은 원문이 아니라 <b>요지를 정리</b>한 거예요. 출처는 채용 정보 정리 글이라, 정확한 문구와 글자 수는 공식 공고를 확인해 주세요.</p>';
+  h+='<div class="inds" role="group" aria-label="업종 필터">'+INDS.map(function(n){var k=n==="전체"?c.r.length:c.r.filter(function(x){return x.i===n}).length;return '<button type="button" class="ind-b" data-ind="'+esc(n)+'" aria-pressed="'+(n===curInd)+'">'+esc(n)+'<small>'+k+'</small></button>'}).join('')+'</div>';
+  h+=rs.length?'<ul class="list">'+rs.map(function(x){return rcard(x)}).join('')+'</ul>':'<p class="empty">이 업종에서 찾은 문항이 아직 없어요.</p>';
+  if(c.ins.length){h+='<div class="insight"><h3>💡 인사이트</h3><ul>'+c.ins.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>'}
+  panel.innerHTML=h;
+}
+tabs.onclick=function(e){var b=e.target.closest('.tab');if(b){cur=+b.dataset.i;inp.value='';curInd="전체";render()}};
+panel.onclick=function(e){var b=e.target.closest('.ind-b');if(b){curInd=b.dataset.ind;render()}};
+inp.addEventListener('input',render);
+render();
+</script></body></html>

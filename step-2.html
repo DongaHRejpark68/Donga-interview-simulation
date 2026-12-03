@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>02. 모집 · 면접관 훈련소</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--navy:#27415B;--amber:#F4B942}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:860px;margin:0 auto}
+a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+.tag{display:inline-block;margin:28px 0 8px;background:var(--coral);color:#fff;font-family:'Jua',sans-serif;font-size:18px;border:3px solid var(--ink);border-radius:999px;padding:2px 16px}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(32px,6vw,52px);margin:0 0 6px;text-wrap:balance}
+.lead{margin:0 0 28px;color:var(--soft);font-size:17px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:28px 24px}
+.card p{margin:0;color:var(--soft)}
+nav{display:flex;justify-content:space-between;gap:12px;margin-top:30px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+
+.sec{margin-top:30px}
+.sec h2{font-family:'Jua',sans-serif;font-weight:400;font-size:25px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.sec h2 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:18px}
+.flow{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}
+.flow li{background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-family:'Jua',sans-serif;font-size:16px}
+.flow li+li::before{content:"→";margin-right:10px;margin-left:-6px;color:var(--ink)}
+.flow li+li{border-left-width:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:6px 0 18px}
+.two .card{padding:20px 18px;box-shadow:0 5px 0 var(--ink)}
+.two h3,.card h3{font-family:'Jua',sans-serif;font-weight:400;font-size:20px;margin:0 0 8px}
+.two ul,.card ul{margin:0;padding-left:20px;color:var(--soft)}
+.two li,.card li{margin:4px 0}
+.card p+p{margin-top:10px}
+.card p b,.card li b{color:var(--ink)}
+.steps{margin:0;padding-left:22px;color:var(--soft)}
+.steps li{margin:6px 0}
+.why{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.why li{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff}
+.why b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:18px;color:var(--ink);margin-bottom:2px}
+.why span{color:var(--soft);font-size:15px}
+.note{background:var(--ink);color:#FFF6E3;border-radius:18px;padding:16px 18px;margin-top:14px}
+.note b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:18px}
+.note p{color:#FFF6E3!important}
+
+.why{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.why li{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff}
+.why b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:18px;color:var(--ink);margin-bottom:2px}
+.why span{color:var(--soft);font-size:15px}
+.note{background:var(--ink);color:#FFF6E3;border-radius:18px;padding:16px 18px;margin-top:14px}
+.note b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:18px}
+.note p{color:#FFF6E3!important}
+.steps{margin:0;padding-left:22px;color:var(--soft)}
+.steps li{margin:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.chips li{background:var(--cream,#FFF4D2);border:2px solid var(--ink);border-radius:999px;padding:0 12px;font-size:14.5px;color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.tab{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:3px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tab small{font-family:'Noto Sans KR',sans-serif;font-size:12px;margin-left:4px;color:var(--soft)}
+.tab[aria-selected="true"]{background:var(--ink);color:#FFF6E3;transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tab[aria-selected="true"] small{color:var(--amber)}
+.tab:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
+.shot{margin:0;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);overflow:hidden}
+.shot button{display:block;width:100%;padding:0;border:0;background:#fff;cursor:zoom-in;position:relative}
+.shot img{display:block;width:100%;height:auto}
+.shot .zoom{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#FFF6E3;border-radius:999px;font-family:'Jua',sans-serif;font-size:13px;padding:0 10px}
+.shot button:focus-visible{outline:4px solid var(--navy);outline-offset:-4px}
+.shot figcaption{padding:10px 14px;border-top:3px solid var(--ink);font-family:'Jua',sans-serif;font-size:17px;background:#FFF4D2}
+.shot figcaption small{display:block;font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--soft)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(30,43,51,.82);display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(100%,900px)}
+.lb img{display:block;width:100%;height:auto;background:#fff;border:3px solid var(--ink);border-radius:12px}
+.lb figcaption{color:#FFF6E3;font-family:'Jua',sans-serif;margin:8px 2px 0}
+.lb .x{position:fixed;right:max(12px,env(safe-area-inset-right,0px));top:max(12px,env(safe-area-inset-top,0px));font-family:'Jua',sans-serif;font-size:16px;background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;cursor:pointer;z-index:51}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.links a{display:block;text-decoration:none;color:inherit;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:14px 16px;transition:transform .12s}
+.links a:hover{transform:translateY(-3px)}
+.links a:focus-visible{outline:4px solid var(--navy);outline-offset:3px}
+.links b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:19px}
+.links span{display:block;color:var(--soft);font-size:14px}
+.links em{font-style:normal;font-family:'Jua',sans-serif;color:var(--coral);font-size:14px}
+.muted{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){.links a{transition:none}}
+.sub{margin:20px 0 6px!important;padding-top:14px;border-top:2px dashed var(--ink);font-size:21px!important}
+.car{display:flex;align-items:center;gap:8px}
+.cb{flex:none;width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);background:var(--amber);font-family:'Jua',sans-serif;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.cb:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.cb:focus-visible,.track:focus-visible{outline:4px solid var(--navy);outline-offset:3px}
+.track{flex:1;min-width:0;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 12px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.ig{flex:0 0 min(78%,250px);scroll-snap-align:center;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);overflow:hidden;text-decoration:none;color:inherit;display:block}
+a.ig:hover{transform:translateY(-3px)}
+.ig .th{aspect-ratio:4/5;background:linear-gradient(135deg,#FFE3A8,#F9D9CF);display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;color:var(--soft);text-align:center;padding:10px}
+.ig .th img{width:100%;height:100%;object-fit:cover;display:block}
+.ig .cap{padding:10px 12px;border-top:3px solid var(--ink)}
+.ig .cap b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:17px;line-height:1.3}
+.ig .cap em{font-style:normal;font-family:'Jua',sans-serif;font-size:14px;color:var(--coral)}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
+.dots i{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);background:#fff}
+.dots i.on{background:var(--ink)}
+@media (max-width:520px){.cb{width:34px;height:34px;font-size:19px}.car{gap:4px}}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.c3{padding:16px}
+.c3 .ic{width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:8px}
+.c3 h3{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;margin:0 0 4px}
+.c3 p{margin:0 0 10px;color:var(--soft);font-size:14.5px}
+.who{display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--soft)}
+.who div{display:flex;gap:8px;align-items:baseline}
+.pill{flex:none;display:inline-block;font-family:'Jua',sans-serif;font-size:13px;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:0 12px}
+.hr{background:#CFE0D4}.biz{background:var(--amber)}
+.tblh{font-family:'Jua',sans-serif;font-weight:400;font-size:19px;margin:22px 0 10px;color:var(--ink)}
+.tbl{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr) minmax(0,1.5fr);border:3px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff;font-size:14px;color:var(--soft)}
+.tbl>div{padding:10px 12px;border-bottom:2px solid var(--ink);border-right:2px solid var(--ink);min-width:0}
+.tbl>div:nth-child(3n){border-right:0}
+.tbl>div:nth-last-child(-n+3){border-bottom:0}
+.tbl .h{font-family:'Jua',sans-serif;font-size:16px;text-align:center;padding:6px;color:var(--ink)}
+.tbl .k{font-family:'Jua',sans-serif;font-size:16px;background:#FFF4D2;color:var(--ink)}
+.tbl ol,.tbl ul{margin:0;padding-left:18px}
+.tbl li{margin:2px 0}
+@media (max-width:640px){
+ .tbl{grid-template-columns:1fr}
+ .tbl>div{border-right:0!important;border-bottom:2px solid var(--ink)!important}
+ .tbl .h{display:none}
+ .tbl>div[data-l]::before{content:attr(data-l);display:block;font-family:'Jua',sans-serif;color:var(--ink);font-size:14px;margin-bottom:3px}
+ .tbl>div:last-child{border-bottom:0!important}
+}
+.arrow{display:flex;flex-direction:column;align-items:center;margin:34px 0 -6px;gap:2px}
+.arrow .ah{width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);box-shadow:0 3px 0 var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;font-size:24px}
+.arrow .at{margin-top:6px;font-family:'Jua',sans-serif;font-size:20px;text-align:center;background:var(--ink);color:#FFF6E3;border-radius:999px;padding:3px 18px}
+</style></head><body><main>
+<a class="back" href="index.html#process">← 채용 절차</a>
+<span class="tag" style="display:block;width:fit-content">STEP 02</span>
+<h1>모집</h1>
+<p class="lead">공고를 만들고 지원자를 모으는 단계예요.</p>
+
+<section class="sec"><h2><i>1</i>채용공고는 누가, 어떻게 만드나요?</h2>
+<ol class="flow"><li>채용소요요청서 기반 초안</li><li>현업 피드백</li><li>수정 · 최종본</li><li>채용 플랫폼 게시</li><li>추가 홍보 콘텐츠 게시 (직무 소개 홈페이지, 인스타그램 콘텐츠 등)</li></ol>
+<p class="muted" style="margin:0 0 12px">공고는 인사팀이 작성해요. 채용 시작 전에 인사팀 매니저가 메일로 아래 세 가지를 물어봐요.</p>
+<div class="three">
+ <div class="card c3"><div class="ic" style="background:var(--sage)">📝</div><h3>수행 업무 내용</h3><p>인사팀이 초안을 쓰고, 현업이 고쳐 줘요.</p>
+  <div class="who"><div><span class="pill hr">인사팀</span>초안 작성·메일 발송</div><div><span class="pill biz">현업</span>추가·수정 회신</div></div></div>
+ <div class="card c3"><div class="ic" style="background:#D6DEF5">🗓️</div><h3>면접 일정·평가위원</h3><p>전형별 평가위원과 가능한 시간을 정해 주세요.</p>
+  <div class="who"><div><span class="pill biz">현업</span>평가위원 선정, 가능 시간 제출</div><div><span class="pill hr">인사팀</span>일정 조율 후 최종 안내</div></div></div>
+ <div class="card c3"><div class="ic" style="background:#FFF4D2">✍️</div><h3>자기소개서 문항</h3><p>기존 문항을 써도, 바꿔도 좋아요.</p>
+  <div class="who"><div><span class="pill biz">현업</span>검증하고 싶은 역량이 있으면 변경</div></div></div>
+</div>
+<h3 class="tblh">↓ 자세히 보면 이렇게 나눠요</h3>
+<div class="tbl">
+ <div class="h">항목</div><div class="h hr">인사팀이 하는 일</div><div class="h biz">현업이 해 주실 일</div>
+ <div class="k">수행 업무 내용</div><div data-l="인사팀이 하는 일"><ol><li>현업이 보내 주신 채용소요요청서와 해당 부서 사업 관련 사내 자료 확인</li><li>수행 업무 초안을 작성해 메일로 발송</li><li>회신을 참고해 공고에 반영하고 채용 플랫폼에 게시</li></ol></div><div data-l="현업이 해 주실 일">초안을 보고 추가하거나 수정할 부분을 회신</div>
+ <div class="k">면접 일정·평가위원</div><div data-l="인사팀이 하는 일">다른 팀의 일정과 합쳐 조율한 뒤 최종 시간을 안내</div><div data-l="현업이 해 주실 일"><ul><li>서류·1차(실무진)·2차(국실본부장)·3차(임원) 전형별 평가위원 선정</li><li>가능한 시간대를 최대한 많이 제출 (특히 1차·2차)</li><li>※ 서류전형과 1차 면접은 평가의 일관성을 위해 평가위원이 동일해야 해요</li></ul></div>
+ <div class="k">자기소개서 문항</div><div data-l="인사팀이 하는 일">기존 자기소개서 문항 제공 (그대로 써도 큰 문제 없어요)</div><div data-l="현업이 해 주실 일"><ul><li>꼭 검증하고 싶은 역량이 있다면 문항 변경</li><li>요즘 트렌드인 <b>AI 관련 문항</b> 1개 추가 추천</li></ul></div>
+</div>
+<p class="muted" style="margin:12px 2px 0">최근에는 공고뿐 아니라 <b>직무 소개 홈페이지</b>, <b>인스타그램 콘텐츠</b>(인터뷰, 릴스 등)로도 직무를 알리고 있어요. 그래서 팀원 인터뷰나 콘텐츠 피드백을 추가로 요청드릴 수 있어요.</p>
+</section>
+
+<section class="sec"><h2><i>2</i>현업·면접관이 확인하거나 결정할 내용</h2>
+<div class="card"><p>인사팀이 공고를 만들지만, 신입사원이 수행할 업무나 자격 요건은 현업에 계신 분들이 훨씬 자세히 알고 있어요. 인사팀은 현업만큼 업무를 깊이 알지 못해서, <b>업무와 자격 요건을 구체적이고 이해하기 쉽게</b> 적어 주실수록 좋아요.</p></div></section>
+
+<section class="sec"><h2><i>3</i>공고 작성에서 자주 생기는 문제</h2>
+<div class="note"><b>정보가 부족하면 미스매칭이 생겨요.</b>
+<p style="margin:6px 0 0">바쁜 와중에 팀의 역할, 주요업무, 자격요건, 우대사항을 자세히 적기는 쉽지 않아요. 하지만 정보 제공이나 검토가 소홀하면 팀이 원하는 인재와 인사팀이 생각한 인재가 달라져서, 핏이 맞는 지원자를 많이 모으지 못할 수 있어요. 부적절한 내용은 인사팀이 걸러서 공고에 싣지 않으니, 팀이 바라는 인재상을 최대한 구체적으로 이야기해 주세요.</p></div></section>
+
+<div class="arrow" aria-hidden="false"><span class="ah">↓</span><span class="at">그래서 어떤 내용이 들어가야 하나요?</span></div>
+
+<section class="sec"><h2><i>4</i>공고에 꼭 들어가는 내용</h2>
+<div class="card">
+<ul class="chips" style="margin:0 0 14px"><li>직무</li><li>주요업무</li><li>자격요건</li><li>우대사항</li></ul>
+<p>보통 <b>신입이 맡을 주요업무</b>, <b>자격요건</b>, <b>우대사항</b>이 기본으로 들어가요. 최대한 구체적이고 자세히 풀어 써 주시면 공고 제작에 도움이 돼요.</p>
+<p style="margin-top:10px">초안은 보통 팀장님께 보내 드리고, 내용 피드백을 반영해 최종본을 만들어요. 최종본은 <b>사람인, 자소설닷컴, 캐치, 잡코리아</b> 등 주요 구인 플랫폼에 올라가요.</p>
+</div></section>
+
+<div class="arrow" aria-hidden="false"><span class="ah">↓</span><span class="at">최종적으로 이런 콘텐츠가 나와요</span></div>
+
+<section class="sec" id="shots"><h2><i>5</i>실제 모집 공고는 이렇게 만들어져요</h2>
+<p class="muted" style="margin:0 0 14px">완성된 모집 공고는 자소설닷컴, 캐치, 사람인, 잡코리아 등 구인 플랫폼에 올라가요. 최근 모집 공고에서 모집 부문이 어떻게 표현되었는지 참고해주세요.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="shots" id="shots-grid"></div>
+</section>
+
+<section class="sec"><h2><i>6</i>직무 소개 홈페이지</h2>
+<p class="muted" style="margin:0 0 12px">인사팀이 직접 만든 직무 소개 페이지예요. 새 탭에서 열려요.</p>
+<div class="links">
+<a href="https://2025damgrecruitmentjd.carrd.co/" target="_blank" rel="noopener"><b>2025 직무 소개 홈페이지</b><span>2025damgrecruitmentjd.carrd.co</span><em>열어 보기 ↗</em></a>
+<a href="https://2026dongailbo.framer.website/" target="_blank" rel="noopener"><b>2026 직무 소개 홈페이지</b><span>2026dongailbo.framer.website</span><em>열어 보기 ↗</em></a>
+</div></section>
+
+<section class="sec" id="insta"><h2><i>7</i>인스타그램 콘텐츠</h2>
+<p class="muted" style="margin:0 0 12px">직무를 소개하는 인스타그램 콘텐츠예요. 옆으로 넘기며 볼 수 있고, 카드를 누르면 인스타그램으로 이동해요.</p>
+<div class="car">
+<button class="cb" id="cprev" type="button" aria-label="이전 카드">‹</button>
+<div class="track" id="track" tabindex="0" aria-label="인스타그램 콘텐츠 목록"></div>
+<button class="cb" id="cnext" type="button" aria-label="다음 카드">›</button>
+</div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<nav><a href="step-1.html">← 이전 단계</a><a href="step-3.html">다음 단계 →</a></nav>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 크게 보기"><button class="x" id="lbx" type="button">닫기 ✕</button><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure></div>
+<script>
+var G=[
+ {n:"수습공채",items:[
+  {t:"2026년 미디어경영직 수습공채",src:"img/jd-2026-regular.png",alt:"2026년 미디어경영직 수습공채 모집부문: 디지털사이니지 영업, 마케팅기획, 사업기획의 담당업무와 우대·선호요건"},
+  {t:"2025년 미디어경영직 수습공채",src:"img/jd-2025-regular.png",alt:"2025년 미디어경영직 수습공채 모집부문: Sales & PR, 마케팅기획, 사업기획, 경영지원, 재경의 담당업무와 필요역량·우대사항"}]},
+ {n:"계약직",items:[
+  {t:"2026년 하반기 미디어경영직 계약직",src:"img/jd-2026h2-contract.png",alt:"2026년 하반기 미디어경영직 계약직 모집: 회계·행정, 콘텐츠 아카이빙의 수행업무와 자격 및 우대사항"},
+  {t:"2026년 상반기 미디어경영직 계약직",src:"img/jd-2026h1-contract.png",alt:"2026년 상반기 미디어경영직 계약직 모집: 디지털 매거진 콘텐츠 제작, 콘텐츠 아카이빙, 뉴스 그래픽 디자인, 안전 관리 총무의 수행업무와 자격 및 우대사항"}]}
+];
+var tabs=document.getElementById('tabs'),grid=document.getElementById('shots-grid'),lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap'),lastBtn=null;
+tabs.innerHTML=G.map(function(g,i){return '<button class="tab" role="tab" type="button" data-i="'+i+'">'+g.n+'<small>'+g.items.length+'</small></button>'}).join('');
+function show(i){
+  tabs.querySelectorAll('.tab').forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+  grid.innerHTML=G[i].items.map(function(x,k){return '<figure class="shot"><button type="button" data-i="'+i+'" data-k="'+k+'" aria-label="'+x.t+' 크게 보기"><img src="'+x.src+'" alt="'+x.alt+'" loading="lazy"><span class="zoom">크게 보기</span></button><figcaption>'+x.t+'</figcaption></figure>'}).join('');
+}
+tabs.onclick=function(e){var b=e.target.closest('.tab');if(b)show(+b.dataset.i)};
+grid.onclick=function(e){var b=e.target.closest('button[data-k]');if(!b)return;var x=G[+b.dataset.i].items[+b.dataset.k];lastBtn=b;lbimg.src=x.src;lbimg.alt=x.alt;lbcap.textContent=x.t;lb.classList.add('on');document.getElementById('lbx').focus();lb.scrollTop=0};
+function close(){lb.classList.remove('on');if(lastBtn)lastBtn.focus()}
+document.getElementById('lbx').onclick=close;
+lb.onclick=function(e){if(e.target===lb)close()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))close()});
+show(0);
+var INSTA=[
+ {t:"콘텐츠 제목 1",thumb:"",url:""},
+ {t:"콘텐츠 제목 2",thumb:"",url:""},
+ {t:"콘텐츠 제목 3",thumb:"",url:""}
+];
+(function(){
+  var tr=document.getElementById('track'),dots=document.getElementById('dots');
+  function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+  tr.innerHTML=INSTA.map(function(x){
+    var th=x.thumb?'<img src="'+esc(x.thumb)+'" alt="'+esc(x.t)+' 썸네일" loading="lazy">':'썸네일<br>준비 중';
+    var inner='<div class="th">'+th+'</div><div class="cap"><b>'+esc(x.t)+'</b><em>'+(x.url?'인스타그램에서 보기 ↗':'링크 준비 중')+'</em></div>';
+    return x.url?'<a class="ig" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="ig">'+inner+'</div>';
+  }).join('');
+  dots.innerHTML=INSTA.map(function(){return '<i></i>'}).join('');
+  function cur(){var c=tr.children,mid=tr.scrollLeft+tr.clientWidth/2,best=0,d=1e9;for(var i=0;i<c.length;i++){var m=c[i].offsetLeft-tr.offsetLeft+c[i].offsetWidth/2,k=Math.abs(m-mid);if(k<d){d=k;best=i}}return best}
+  function upd(){var n=cur();[].forEach.call(dots.children,function(e,i){e.className=i===n?'on':''})}
+  function go(dir){var c=tr.children,n=Math.max(0,Math.min(c.length-1,cur()+dir));tr.scrollTo({left:c[n].offsetLeft-tr.offsetLeft-(tr.clientWidth-c[n].offsetWidth)/2,behavior:'smooth'})}
+  document.getElementById('cprev').onclick=function(){go(-1)};
+  document.getElementById('cnext').onclick=function(){go(1)};
+  tr.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});
+  tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+  upd();
+})();
+</script>
+</body></html>

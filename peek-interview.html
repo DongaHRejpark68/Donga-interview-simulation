@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>다른 팀은 어떤 질문을 할까 · 면접관 훈련소</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--amber:#F4B942;--teal:#1F8A70;--navy:#27415B;--cream:#FFF4D2;--sage:#CFE0D4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:980px;margin:0 auto}
+.btn,a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink);cursor:pointer}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(32px,6vw,52px);margin:28px 0 6px;text-wrap:balance;line-height:1.15}
+.lead{margin:0 0 22px;color:var(--soft);font-size:17px}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.jump a{text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:15px;border:3px solid var(--ink);border-radius:999px;padding:0 14px;background:var(--card)}
+.jump a.soon{opacity:.55}
+h2.sec{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(26px,4vw,34px);margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;scroll-margin-top:16px}
+.k{display:inline-block;background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:0 12px;font-family:'Jua',sans-serif;font-size:15px}
+.subh{margin:0 0 18px;color:var(--soft)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 14px}
+.bar h3{font-family:'Jua',sans-serif;font-weight:400;font-size:24px;margin:0}
+.bar h3 em{font-style:normal;color:var(--coral)}
+.hint{color:var(--soft);font-size:14px;margin:-6px 0 14px}
+/* TOP 10 */
+.top{display:grid;gap:18px}
+.q{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);overflow:hidden}
+.q summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:14px 16px}
+.q summary::-webkit-details-marker{display:none}
+.q summary:focus-visible{outline:4px solid var(--navy);outline-offset:-4px}
+.no{flex:none;width:46px;height:46px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);font-family:'Jua',sans-serif;font-size:21px;display:flex;align-items:center;justify-content:center}
+.qt{min-width:0;flex:1}
+.qt b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(19px,3vw,23px);line-height:1.3}
+.qt span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.chev{flex:none;width:32px;height:32px;border-radius:50%;border:3px solid var(--ink);background:var(--amber);display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;transition:transform .2s}
+.q[open] .chev{transform:rotate(180deg)}
+.q[open] summary{background:var(--cream);border-bottom:3px solid var(--ink)}
+.body{padding:16px 18px 20px;display:grid;gap:16px}
+.lab{display:inline-block;font-family:'Jua',sans-serif;font-size:15px;color:#fff;background:var(--teal);border-radius:999px;padding:0 12px;margin-bottom:6px}
+.lab.n{background:var(--navy)}
+.lab.a{background:var(--coral)}
+.body p{margin:0}
+.body ul{margin:0;padding-left:20px}
+.body li{margin:3px 0}
+.ex{background:var(--cream);border:2px dashed var(--ink);border-radius:16px;padding:12px 16px;position:relative}
+.ex p{color:var(--ink)}
+/* categories */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.tab{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:3px 16px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.tab small{font-family:'Noto Sans KR',sans-serif;font-size:12px;margin-left:4px;color:var(--soft)}
+.tab[aria-selected="true"]{background:var(--ink);color:#FFF6E3;transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tab[aria-selected="true"] small{color:var(--amber)}
+.tab:focus-visible{outline:4px solid var(--navy);outline-offset:2px}
+.panel{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:20px 18px}
+.panel>p{margin:0 0 14px;color:var(--soft)}
+.tip{background:var(--ink);color:#FFF6E3;border-radius:16px;padding:12px 16px;margin:0 0 16px}
+.tip b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:17px;margin-right:6px}
+.ql{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.ql li{display:flex;gap:10px;align-items:center;border:2px solid var(--ink);border-radius:14px;padding:9px 12px;background:#fff}
+.ql i{flex:none;font-style:normal;font-family:'Jua',sans-serif;min-width:34px;height:30px;padding:0 6px;border-radius:999px;background:var(--amber);border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:15px}
+.soonc{margin-top:46px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:22px 20px}
+.card h2{font-family:'Jua',sans-serif;font-weight:400;font-size:23px;margin:12px 0 4px;line-height:1.25}
+.card p{margin:0 0 12px;color:var(--soft);font-size:14.5px}
+.card em{font-style:normal;font-family:'Jua',sans-serif;color:var(--coral)}
+.sp{margin-top:50px}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+</style></head><body><main>
+<a class="back" href="peek.html">← 질문 엿보기</a>
+
+
+<section id="iv">
+  <h2 class="sec" style="margin-top:26px"><span class="k">면접 질문</span>다른 회사, 팀은 이런 질문을 해요</h2>
+  <p class="subh">먼저 가장 자주 나오는 10가지부터 볼게요. 카드를 눌러 펼쳐 보세요.</p>
+
+  <div class="bar"><h3>🔥 최다 빈출 질문 <em>TOP 10</em></h3><button class="btn" id="allBtn" type="button">모두 펼치기</button></div>
+  <div class="top" id="top"></div>
+
+  <div class="bar sp"><h3>분야별 면접 질문 <em>48</em></h3></div>
+  <p class="hint">분야를 눌러 바꿔 볼 수 있어요. (번호는 전체 질문 기준이에요)</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+</section>
+
+</main>
+<script>
+var TOP=[
+{q:"1분 자기소개를 부탁드립니다",i:"첫인상과 함께, 이 사람이 직무에 어울리는 지원자인지 가늠하는 질문이에요.",c:["30~60초 분량으로 핵심만 압축했는지","이름과 지원 직무를 명확히 밝혔는지","직무와 연결되는 대표 경험 1~2개를 간결하게 소개했는지"],e:"안녕하세요. ○○ 직무에 지원한 ○○○입니다. 대학 시절 △△ 프로젝트를 진행하며 데이터 기반으로 문제를 정의하고 해결하는 경험을 쌓았고, 인턴십에서는 ○○ 업무를 맡아 □□라는 결과를 만들어 보았습니다. 이러한 경험을 바탕으로 귀사의 ○○ 직무에서 기여하고 싶습니다."},
+{q:"우리 회사에 지원한 이유는 무엇인가요?",i:"회사를 얼마나 이해하고 있고, 진정성 있게 지원했는지 확인하는 질문이에요.",c:["“업계 1위라서”, “안정적이라서” 같은 답변은 높은 점수를 주기 어려워요","회사의 사업 방향이나 최근 행보 중 본인의 경험과 연결되는 지점을 구체적으로 말했는지","단순한 호감이 아니라 논리적인 이유와 조직 적합성을 보여주는 것이 핵심이에요"],e:"귀사가 최근 진행한 ○○ 프로젝트를 보고, 제가 △△에서 쌓은 경험과 직접적으로 연결될 수 있겠다고 생각했습니다. 특히 □□라는 방향성에 공감해 지원하게 되었습니다."},
+{q:"본인의 강점과 약점은 무엇인가요?",i:"자기 객관화 능력과, 약점을 알고 보완하려는 태도가 있는지 확인하는 질문이에요.",c:["강점을 직무와 관련된 실제 사례 중심으로 설명했는지","약점은 개선 노력을 함께 말해서 솔직함과 성실함을 보여주는지","“단점은 완벽주의입니다” 같은 정형화된 답변은 추가 질문으로 한 번 더 확인하는 것이 좋아요"],e:"강점은 데이터를 바탕으로 의사결정을 내리는 점입니다. ○○ 프로젝트에서 정량 분석으로 △△한 결과를 도출했습니다. 약점은 디테일에 집중하다 전체 일정을 놓치는 경향이 있어, 최근에는 주 단위로 작업을 점검하는 루틴을 만들어 개선하고 있습니다."},
+{q:"살면서 가장 힘들었던 경험과 극복 방법을 말해주세요",i:"어려운 상황에서의 회복력과 문제 해결 방식, 그 안에서 무엇을 배웠는지 보는 질문이에요.",c:["경험을 나열하지 않고, 어떤 상황에서 무엇을 했는지 구조적으로 설명했는지","STAR 기법(Situation 상황 · Task 과업 · Action 행동 · Result 결과)으로 답했는지 — 아니라면 추가 질문으로 다시 확인해요","결과뿐 아니라 그 경험에서 무엇을 배웠는지 함께 말하면 더 높은 점수를 줄 수 있어요"],e:"학과 팀 프로젝트에서 마감 1주를 앞두고 핵심 데이터가 누락된 상황을 겪었습니다(S). 발표 일정을 지키기 위해 데이터를 다시 확보해야 했고(T), 팀원들과 역할을 재분배한 뒤 제가 데이터 재수집을 맡아 야간에 처리했습니다(A). 그 결과 예정된 일정 안에 발표를 마칠 수 있었습니다(R)."},
+{q:"갈등을 해결한 경험이 있나요?",i:"조직 안에서 다른 사람과 협업하고, 입장 차이를 조율할 수 있는 사람인지 확인하는 질문이에요.",c:["협업 능력과 커뮤니케이션 방식을 보는 질문이에요","원인 → 대응 방식 → 결과의 흐름으로 설명하도록 구체적으로 묻고, 추가 질문으로 분위기를 이끌어 주세요","갈등의 원인이 상대방에게 있다는 식의 답변은 추가 질문으로 다시 확인해요"],e:"팀 프로젝트에서 방향성을 두고 의견이 갈린 적이 있습니다. 각자의 의견을 듣고 공통점과 차이점을 정리해 공유했고, 데이터 기반으로 우선순위를 정해 합의에 이르렀습니다."},
+{q:"이 직무에 지원한 이유는 무엇인가요?",i:"직무에 대한 이해도와 본인의 적합성, 오래 일할 수 있는 동기가 있는지 확인하는 질문이에요.",c:["직무에 대한 이해도와 본인의 적합성을 동시에 봐요","직무에서 요구하는 역량 중 본인이 갖춘 부분을 구체적 경험과 연결했는지","단순한 흥미가 아니라 직무에 맞는 성향과 경험이 함께 드러나는지"],e:"○○ 직무는 데이터를 바탕으로 문제를 정의하고 가설을 검증하는 일이라고 이해하고 있습니다. 저는 학부 시절 △△ 프로젝트에서 사용자 행동 데이터를 분석해 □□한 인사이트를 도출한 경험이 있는데, 이 과정에서 정량 분석과 가설 검증에 흥미를 느꼈습니다. 이런 경험과 성향이 ○○ 직무에 잘 맞는다고 판단해 지원하게 되었습니다."},
+{q:"입사 후 5년 뒤 본인의 모습은 어떻게 그리고 있나요?",i:"장기적으로 회사에 머무르며 성장할 의지가 있는지, 커리어 비전이 회사와 맞는지 보는 질문이에요.",c:["장기적인 성장 의지와 회사에서의 커리어 비전이 일치하는지","막연한 포부보다 직무의 성장 단계에 맞춘 구체적인 그림을 제시하는지","답변이 합격 후 맡게 될 업무나 조직이 제공할 수 있는 커리어 방향과 크게 다르지 않은지","목표의 수준이 지나치게 높거나 낮지는 않은지"],e:"5년 뒤에는 ○○ 직무에서 작은 프로젝트를 직접 리드해 본 경험을 가진 실무자가 되고 싶습니다. 입사 후 1~2년은 기본 업무를 정확히 익히는 데 집중하고, 그 이후에는 △△ 영역으로 전문성을 넓혀가며 팀에 기여할 수 있는 사람이 되고자 합니다."},
+{q:"본인이 우리 회사에 어떤 기여를 할 수 있나요?",i:"채용했을 때 회사가 얻을 수 있는 구체적인 기대 효과를 가늠하기 위한 질문이에요.",c:["“열심히 하겠습니다” 같은 추상적인 답변에 그치지 않는지","본인이 가진 역량과 회사의 필요를 고민해서 서로 연결한 답변이 가장 좋아요"],e:"귀사가 최근 △△ 영역으로 사업을 확장하고 있다고 알고 있습니다. 저는 ○○ 프로젝트에서 □□ 도구를 활용해 비슷한 문제를 다뤄본 경험이 있어, 입사 초기부터 해당 업무에 빠르게 적응해 작은 부분이라도 기여할 수 있을 것이라 생각합니다."},
+{q:"본인의 차별점은 무엇이라 생각하나요?",i:"다른 지원자와 구분되는 본인만의 강점이 직무와 어떻게 연결되는지 확인하는 질문이에요.",c:["말한 차별점이 평이하지 않고, 다른 지원자와 구분이 되는지","경험·전공·관점 중 직무와 연결되는 차별점 한 가지를 골라 구체적인 사례로 뒷받침하면 가장 좋아요","명확한 단어와 구체적인 사례로 설명하도록 질문으로 유도해 주세요"],e:"제 차별점은 ○○과 △△을 함께 다뤄본 경험입니다. 학부에서 □□를 전공하면서도 ◇◇ 분야 프로젝트에 꾸준히 참여해, 두 영역을 연결하는 시각을 갖게 되었습니다. 단일 분야 경험만 있는 지원자와 달리 두 관점에서 문제를 바라볼 수 있다는 점이 강점이라고 생각합니다."},
+{q:"마지막으로 하고 싶은 말이 있나요?",i:"면접 동안 보여준 인상을 어떻게 정리하고 마무리하는지, 마지막 태도를 보는 질문이에요.",c:["면접에서 충분히 전달하지 못한 강점이나 의지를 한 번 더 짚는 기회로 잘 활용하는지","준비했지만 말하지 못한 내용이 길고 장황해질 수 있어요. 시간 관리가 안 되면 곤란하니, 때에 맞춰 예의 바르게 정리시키는 면접관의 진행 능력도 필요해요"],e:"오늘 면접을 통해 ○○ 직무와 회사에 대해 더 깊이 이해할 수 있어 의미 있는 시간이었습니다. 앞서 충분히 말씀드리지 못했지만, △△ 경험에서 쌓은 □□ 역량을 귀사에서 꼭 펼쳐 보고 싶습니다. 좋은 기회 주셔서 감사합니다."}
+];
+var CATS=[
+{n:"이력서 기반",d:"지원자가 작성한 이력서 내용을 바탕으로 사실 관계를 확인하고, 그 안에서 어떤 경험과 강점을 쌓아 왔는지 파악하는 질문이에요.",t:null,s:1,q:["1분 자기소개를 해주세요.","재학 시절 ○년간의 공백이 있는데 이 기간 동안 무엇을 했나요?","학점이 좋지 않은데 이유가 무엇인가요?","학창 시절 진행했던 프로젝트에 대해 말해주세요.","지원 분야와 전공이 맞지 않는데 지원한 이유는 무엇인가요?","전공을 선택한 이유는 무엇인가요?","전공에서 가장 관심 있었던 과목과 그 이유를 말해주세요.","전공과 직무의 관련성을 설명해주세요.","학교를 오래 다닌 편인데 특별한 이유가 있나요?","마지막 학기 성적이 다소 낮은데 이유가 무엇인가요?"]},
+{n:"인성 관련",d:"지원자의 가치관, 태도, 위기 대처 방식 등 사람 됨됨이를 확인하는 질문이에요. 정답이 정해져 있지 않은 만큼 구체적인 경험과 함께 답하는 것이 좋아요.",t:"단순한 ‘책임감, 성실성’ 같은 흔한 강점이 아니라, 직무와 연결된 강점과 그 강점이 실제 경험 속에서 발휘된 사례",s:11,q:["스트레스는 어떻게 해소하나요?","인생에서 실패했던 경험을 말해주세요.","인생에서 가장 열정적이었던 순간은 언제였나요?","누군가와 갈등했던 경험이 있나요?","친구들은 본인을 어떤 사람이라고 이야기하나요?","인생에서 가장 기억에 남는 순간은 언제인가요?","본인의 강점은 무엇인가요?","본인의 단점은 무엇인가요?","인생의 목표는 무엇인가요?","본인의 직업관은 무엇인가요?"]},
+{n:"지원 회사 관련",d:"지원자가 회사에 대해 얼마나 이해하고 있는지, 진정성 있게 지원했는지 확인하는 질문이에요. 회사 홈페이지, 최근 뉴스, 인재상 등을 미리 살펴보고 답변을 준비해 두면 좋아요.",t:"회사의 가치관·비전과 지원자의 목표가 얼마나 일치하는지 / 단순한 기업 칭찬이 아니라 본인의 경험과 회사가 연결되는지 / 단기(1~3년), 중장기(5년 이상) 목표가 있고 회사의 방향성과 맞는지",s:21,q:["왜 ○○ 회사에 지원했나요?","○○ 회사에 입사하기 위해 무엇을 준비했나요?","회사의 인재상 중 어떤 점이 본인과 부합한다고 생각하나요?","입사 후 포부가 무엇인가요?","우리가 본인을 뽑아야 하는 이유는 무엇인가요?","회사를 알게 된 계기는 무엇인가요?","본인이 회사에 어떤 도움을 줄 수 있다고 생각하나요?","지방 근무가 가능한가요?","회사의 최근 이슈에 대해 찾아본 것이 있나요?","다른 기업 면접도 보고 있나요?"]},
+{n:"직무 관련",d:"해당 직무에 대한 이해도와 적합성을 확인하는 질문이에요. 직무에서 요구하는 역량과 본인의 경험을 연결해 답변하는 것이 핵심이에요.",t:"지원하는 직무와 관련된 경험이 있는지, 직무를 수행할 수 있는 역량을 어떻게 키웠는지",s:31,q:["해당 직무에 지원한 이유는 무엇인가요?","해당 직무에 필요한 역량은 무엇이라 생각하나요?","직무가 바뀌어도 괜찮은가요?","전공과 직무의 관련성을 설명해주세요.","지원 분야에 대한 지식과 향후 발전 방향을 말해주세요.","입사 후 하고 싶은 업무는 무엇인가요?","해당 직무에 필요한 자질 중 어떤 점이 본인과 부합한다고 생각하나요?","직무와 관련된 본인의 강점은 무엇인가요?","해당 직무를 언제 알게 되었나요?","직무와 관련해 최근 관심 있는 이슈를 설명해주세요."]},
+{n:"회사 생활 관련",d:"입사 후 실제 업무 환경에서 어떻게 행동할지를 가늠하는 질문이에요. 무조건 “네”라고 답하기보다는 본인의 태도와 균형 감각을 함께 보여주는 답변이 효과적이에요.",t:null,s:41,q:["상사와 의견이 다를 때 어떻게 대처하겠나요?","상사가 부당한 업무 지시를 한다면 어떻게 하겠나요?","업무 강도가 센 편입니다. 괜찮은가요?","출장이 잦을 수 있는데 어떻게 생각하나요?","고객이 불만을 제기하면 어떻게 대처하겠나요?","상사가 주말 근무나 야근을 지시한다면 어떻게 하겠나요?","회사 생활에서 가장 중요하다고 생각하는 것은 무엇인가요?","입사한다면 어떤 자세로 업무에 임하겠나요?","해외 근무를 하게 되어도 괜찮은가요?","거래처와 갈등이 생기면 어떻게 대처하겠나요?"]},
+{n:"조직 적합성",d:"지원자의 가치관과 일하는 방식이 팀·조직과 맞는지 확인하는 질문이에요. ‘우리 회사와 잘 맞나요?’처럼 직접 묻기보다 과거 경험을 물어 판단하면 근거가 남아요. (원티드랩 컬처핏 면접 글을 참고해 정리했어요)",t:"협업, 갈등, 실패, 피드백 같은 장면에서 지원자가 실제로 어떻게 행동했는지 / 회사의 일하는 방식과 연결되는 구체적인 경험이 있는지",s:51,q:["지금까지 일하면서 가장 어려웠던 협업 경험은 무엇이었나요?","동료와 의견이 크게 달랐을 때 어떻게 해결했나요?","가장 크게 실패했던 경험과 그 경험에서 배운 점은 무엇인가요?","기억에 남는 피드백을 받은 적이 있나요? 그 뒤 무엇을 바꿨나요?","함께 일하고 싶은 동료는 어떤 사람인가요?","일하는 환경에서 가장 중요하게 생각하는 것은 무엇인가요?","팀의 결정이 본인 생각과 다를 때 어떻게 행동했나요?","이전 팀에서 본인이 맡았던 역할은 무엇이었나요?"]}
+];
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+document.getElementById('top').innerHTML=TOP.map(function(x,n){
+ return '<details class="q"><summary><span class="no">'+(n+1)+'</span><span class="qt"><b>'+esc(x.q)+'</b><span>'+esc(x.i)+'</span></span><span class="chev" aria-hidden="true">▾</span></summary><div class="body">'
+ +'<div><span class="lab">질문 의도</span><p>'+esc(x.i)+'</p></div>'
+ +'<div><span class="lab n">다른 면접관들은 이런 점을 확인해요</span><ul>'+x.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul></div>'
+ +'<div><span class="lab a">좋은 예시</span><div class="ex"><p>“'+esc(x.e)+'”</p></div></div></div></details>';
+}).join('');
+var all=document.getElementById('allBtn');
+all.onclick=function(){var ds=document.querySelectorAll('#top details');var open=all.dataset.o!=='1';ds.forEach(function(d){d.open=open});all.dataset.o=open?'1':'0';all.textContent=open?'모두 접기':'모두 펼치기'};
+var tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+tabs.innerHTML=CATS.map(function(c,i){return '<button class="tab" role="tab" type="button" data-i="'+i+'">'+c.n+'<small>'+c.q.length+'</small></button>'}).join('');
+function show(i){
+ var c=CATS[i];
+ tabs.querySelectorAll('.tab').forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+ panel.innerHTML='<p>'+esc(c.d)+'</p>'+(c.t?'<div class="tip"><b>면접관이 확인하면 좋을 부분</b>'+esc(c.t)+'</div>':'')
+  +'<ol class="ql" style="list-style:none">'+c.q.map(function(q,k){return '<li><i>'+(c.s+k)+'</i><span>'+esc(q)+'</span></li>'}).join('')+'</ol>';
+}
+tabs.onclick=function(e){var b=e.target.closest('.tab');if(b)show(+b.dataset.i)};
+show(0);
+</script>
+</body></html>

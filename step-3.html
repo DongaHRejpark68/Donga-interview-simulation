@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>03. 서류전형 · 면접관 훈련소</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFF1D6;--dots:#F0D9A8;--ink:#1E2B33;--soft:#4A5A63;--card:#FFFDF6;--coral:#EE6A4F;--navy:#27415B;--amber:#F4B942}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background-color:var(--paper);background-image:radial-gradient(var(--dots) 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:'Noto Sans KR',system-ui,sans-serif;line-height:1.6;padding:28px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:860px;margin:0 auto}
+a.back{display:inline-block;text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+.tag{display:inline-block;margin:28px 0 8px;background:var(--coral);color:#fff;font-family:'Jua',sans-serif;font-size:18px;border:3px solid var(--ink);border-radius:999px;padding:2px 16px}
+h1{font-family:'Jua',sans-serif;font-weight:400;font-size:clamp(32px,6vw,52px);margin:0 0 6px;text-wrap:balance}
+.lead{margin:0 0 28px;color:var(--soft);font-size:17px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:0 7px 0 var(--ink);padding:28px 24px}
+.card p{margin:0;color:var(--soft)}
+nav{display:flex;justify-content:space-between;gap:12px;margin-top:30px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:2px 16px;box-shadow:0 3px 0 var(--ink)}
+
+.sec{margin-top:30px}
+.sec h2{font-family:'Jua',sans-serif;font-weight:400;font-size:25px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.sec h2 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:18px}
+.flow{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}
+.flow li{background:var(--amber);border:3px solid var(--ink);border-radius:999px;padding:2px 14px;font-family:'Jua',sans-serif;font-size:16px}
+.flow li+li::before{content:"→";margin-right:10px;margin-left:-6px;color:var(--ink)}
+.flow li+li{border-left-width:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:6px 0 18px}
+.two .card{padding:20px 18px;box-shadow:0 5px 0 var(--ink)}
+.two h3,.card h3{font-family:'Jua',sans-serif;font-weight:400;font-size:20px;margin:0 0 8px}
+.two ul,.card ul{margin:0;padding-left:20px;color:var(--soft)}
+.two li,.card li{margin:4px 0}
+.card p+p{margin-top:10px}
+.card p b,.card li b{color:var(--ink)}
+.steps{margin:0;padding-left:22px;color:var(--soft)}
+.steps li{margin:6px 0}
+.why{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.why li{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff}
+.why b{display:block;font-family:'Jua',sans-serif;font-weight:400;font-size:18px;color:var(--ink);margin-bottom:2px}
+.why span{color:var(--soft);font-size:15px}
+.note{background:var(--ink);color:#FFF6E3;border-radius:18px;padding:16px 18px;margin-top:14px}
+.note b{font-family:'Jua',sans-serif;font-weight:400;color:var(--amber);font-size:18px}
+.note p{color:#FFF6E3!important}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:14px}
+.stat{background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);padding:12px 14px}
+.stat small{display:block;color:var(--soft);font-size:13px}
+.stat b{font-family:'Jua',sans-serif;font-weight:400;font-size:26px;line-height:1.2;display:block}
+.stat span{font-size:13px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.c3{padding:16px}
+.c3 .ic{width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:8px}
+.c3 h3{font-family:'Jua',sans-serif;font-weight:400;font-size:21px;margin:0 0 4px}
+.c3 p{margin:0 0 6px;color:var(--soft);font-size:14.5px}
+.c3 p b{color:var(--ink)}
+.eval{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.eval .card{padding:16px}
+.eval h3{display:flex;gap:8px;align-items:center}
+.tagp{display:inline-block;font-family:'Jua',sans-serif;font-size:14px;border:2px solid var(--ink);border-radius:999px;padding:0 12px;background:var(--amber);color:var(--ink)}
+.tagp.t{background:#CFE0D4}
+.read{border:3px solid var(--ink);border-radius:20px;background:#fff;box-shadow:0 6px 0 var(--ink);overflow:hidden;margin-top:14px}
+.read>header{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 14px;background:var(--ink);color:#FFF6E3}
+.read>header b{font-family:'Jua',sans-serif;font-weight:400;font-size:19px;color:var(--amber)}
+.read>header span{font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols>div{padding:12px 14px;border-right:2px solid var(--ink);font-size:14px;color:var(--soft);min-width:0}
+.cols>div:last-child{border-right:0}
+.cols h4{margin:0 0 6px;font-family:'Jua',sans-serif;font-weight:400;font-size:18px;color:var(--ink);display:flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.cols ul{margin:0;padding-left:18px}
+.cols li{margin:3px 0}
+.res{display:inline-block;margin-top:6px;font-family:'Jua',sans-serif;font-size:14px;border:2px solid var(--ink);border-radius:999px;padding:0 10px;color:var(--ink);background:var(--cream,#FFF4D2)}
+.star{margin:8px 0 0;font-size:13.5px;background:#FFF4D2;border:2px dashed var(--ink);border-radius:12px;padding:6px 10px;color:var(--ink)}
+.red{color:var(--coral);font-weight:700}
+.rows{display:grid;gap:10px}
+.g{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,.9fr);gap:12px;align-items:center;border:3px solid var(--ink);border-radius:16px;background:#fff;padding:10px 12px}
+.g .b{border:3px solid var(--ink);border-radius:14px;text-align:center;padding:4px 0;font-family:'Jua',sans-serif;font-size:22px;line-height:1.1}
+.g .b small{display:block;font-family:'Noto Sans KR',sans-serif;font-size:12px;color:var(--ink)}
+.g .m b{font-family:'Jua',sans-serif;font-weight:400;font-size:17px}
+.g .m span.d{display:block;font-size:13.5px;color:var(--soft)}
+.g .r{font-size:13px;color:var(--soft)}
+.g .bar{height:14px;border:2px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin-top:3px}
+.g .bar i{display:block;height:100%;border-right:2px solid var(--ink)}
+.g .m .pass{display:inline-block;margin-left:6px;font-family:'Jua',sans-serif;font-size:12px;color:#fff;background:var(--teal);border:2px solid var(--ink);border-radius:999px;padding:0 8px;vertical-align:middle}
+.cta{margin-top:34px;background:var(--card);border:3px solid var(--ink);border-radius:24px;box-shadow:0 8px 0 var(--ink);padding:22px 20px;display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;justify-content:space-between;background-image:radial-gradient(#F0D9A8 1.5px,transparent 1.6px);background-size:18px 18px}
+.cta h3{font-family:'Jua',sans-serif;font-weight:400;font-size:26px;margin:0 0 4px}
+.cta p{margin:0;color:var(--soft);font-size:15px}
+.cta a{flex:none;text-decoration:none;font-family:'Jua',sans-serif;font-size:22px;color:#fff;background:var(--coral);border:3px solid var(--ink);border-radius:999px;padding:6px 26px;box-shadow:0 5px 0 var(--ink);transition:transform .12s}
+.cta a:hover{transform:translateY(-3px)}
+.cta a:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.cta a:focus-visible{outline:4px solid var(--navy);outline-offset:4px}
+.mini{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.mini li{font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:0 10px;background:#fff;color:var(--ink)}
+.arrow{display:flex;flex-direction:column;align-items:center;margin:34px 0 -6px;gap:2px}
+.arrow .ah{width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--ink);box-shadow:0 3px 0 var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Jua',sans-serif;font-size:24px}
+.arrow .at{margin-top:6px;font-family:'Jua',sans-serif;font-size:20px;text-align:center;background:var(--ink);color:#FFF6E3;border-radius:999px;padding:3px 18px}
+@media (max-width:640px){
+ .cols{grid-template-columns:1fr}.cols>div{border-right:0;border-bottom:2px solid var(--ink)}.cols>div:last-child{border-bottom:0}
+ .g{grid-template-columns:78px minmax(0,1fr)}.g .r{grid-column:1/-1}
+ .cta a{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.cta a{transition:none}}
+</style></head><body><main>
+<a class="back" href="index.html#process">← 채용 절차</a>
+<span class="tag" style="display:block;width:fit-content">STEP 03</span>
+<h1>서류전형</h1>
+<p class="lead">서류평가 · 지원서와 자기소개서를 평가하는 단계예요.</p>
+
+<section class="sec"><h2><i>1</i>서류평가는 이렇게 진행돼요</h2>
+<ol class="flow"><li>공고 게시</li><li>지원자가 채용 사이트에서 이력서·자기소개서 작성</li><li>지원 마감</li><li>평가 사이트 오픈</li><li>평가 진행</li></ol>
+<div class="card"><p>공고가 올라가면 지원자들이 동아일보 채용 사이트에 접속해 이력서와 자기소개서를 작성해요. 자기소개서 지원 마감 시간이 지나면, 인사팀이 평가자분들께 <b>전 지원자의 이력서와 자기소개서를 열람하고 평가할 수 있는 채용 솔루션 시스템(평가 사이트)</b>을 열어 드려요. 평가 사이트에 들어가서 평가를 진행해 주시면 돼요.</p></div>
+<div class="stats">
+ <div class="stat"><small>평가 기간</small><b>4일 ~ 1주일</b><span>인사팀이 드려요</span></div>
+ <div class="stat"><small>기간제 지원자</small><b>50 ~ 200명</b><span>통상 기준</span></div>
+ <div class="stat"><small>미디어경영직 수습 지원자</small><b>200 ~ 500명</b><span>통상 기준</span></div>
+</div>
+<div class="note"><b>평가 초반부터 기준을 세워 두세요.</b>
+<p style="margin:6px 0 0">직무별로 지원자 수 편차는 있지만, 많은 지원자를 짧은 기간에 모두 평가해야 해요. 평가를 시작할 때부터 기준을 분명히 세우고 접근하는 것이 좋아요.</p></div>
+</section>
+
+<section class="sec"><h2><i>2</i>평가할 때 당부드려요</h2>
+<div class="three">
+ <div class="card c3"><div class="ic" style="background:#D6DEF5">🔒</div><h3>개인정보 보안</h3><p><b>채용은 전체 과정의 보안이 가장 중요해요.</b></p><p>지원자의 개인정보나 평가·채점 기준이 의도치 않게 유출되지 않도록 주의해 주세요.</p></div>
+ <div class="card c3"><div class="ic" style="background:#FFF4D2">📝</div><h3>평가 코멘트 작성</h3><p>평가 상위권(<b>A, B+</b>) 지원자는 <b>반드시 평가 코멘트</b>를 남겨 주세요.</p><p>지원자의 특이점이나 인상 깊었던 점, 높은(혹은 낮은) 점수를 준 이유를 간략히 적어 주시면 돼요.</p></div>
+ <div class="card c3"><div class="ic" style="background:#CFE0D4">💡</div><h3>역량 위주 평가</h3><p>직무적합성, 조직적합성 등 <b>역량에 기반해서</b> 평가해 주세요.</p></div>
+</div></section>
+
+<section class="sec"><h2><i>3</i>인사팀이 권장하는 평가 요소</h2>
+<div class="eval">
+ <div class="card"><h3><span class="tagp">직무적합성</span></h3><ul><li>전공 및 전문지식 (자격증 등)</li><li>직무 관련 경험</li><li>문제해결력</li></ul></div>
+ <div class="card"><h3><span class="tagp t">조직적합성</span></h3><ul><li>협업</li><li>책임감</li><li>지원 동기</li><li>종합 인성</li></ul></div>
+</div></section>
+
+<section class="sec"><h2><i>4</i>다회독으로 평가해요</h2>
+<div class="card"><p>서류평가는 <b>평가 요소의 기대수준을 충족할 가능성이 낮은 사람을 선별하는 과정</b>이에요. 많은 지원서를 검토할 때는 1회독으로 <b>부적합 / 적합 / 보류</b>를 빠르게 나누고, 부적합은 제외한 뒤 적합·보류 지원서를 다회독하며 평가하는 것을 권장해요.</p></div>
+
+<div class="read"><header><b>1회독</b><span>입사지원서 검토 · 직무 적합성 초점 (경력, 이력서 중심)</span></header>
+<div class="cols">
+ <div><h4><span class="dot" style="background:#FDCDBB"></span>부적합</h4><ul><li>자격 요건 미충족 (학력, 졸업(예정)일 등)</li><li>작성 불성실</li><li><span class="red">과거 지원이력 확인</span></li><li><span class="red">면접 불참이력 확인</span></li></ul><span class="res">→ C, D 불합격권 평가</span></div>
+ <div><h4><span class="dot" style="background:#B8E5DE"></span>적합</h4><ul><li>부적합 요건 통과</li><li>JD 기준에 부합 (인턴, 대외활동, 경험 활동 등으로 직무 적합성 판단)</li></ul><span class="res">→ A, B+ 합격권 평가</span><p class="star">★ 직무에 얼마나 근접한가? 비슷한 경험, 이력이 있나?</p></div>
+ <div><h4><span class="dot" style="background:#FDEFC4"></span>보류</h4><ul><li>자격 요건 충족</li><li>JD 기준에 부합하나 평이할 때</li></ul><span class="res">→ B 평가</span></div>
+</div></div>
+
+<div class="read"><header><b>2회독</b><span>자기소개서 정성 평가 · 조직 적합성 초점</span></header>
+<div class="cols">
+ <div><h4><span class="dot" style="background:#E0C3E8"></span>합격권</h4><ul><li>A, B+ 분류 확정</li><li>우수 인재의 기준점으로 삼기</li></ul></div>
+ <div><h4><span class="dot" style="background:#FDEFC4"></span>보류권 판별</h4><ul><li>B → 합격권 혹은</li><li>B → 불합격권 판단</li></ul></div>
+ <div><h4><span class="dot" style="background:#FDCDBB"></span>불합격권</h4><ul><li>나머지 불합격권 확정</li></ul></div>
+</div></div>
+</section>
+
+<section class="sec"><h2><i>5</i>평가 등급과 권장 비율</h2>
+<p class="muted" style="margin:0 0 12px">통상 <b>A ~ B+ 등급까지를 합격권</b>으로 분류해요. 비율은 평가 등급별 권장 비율이에요.</p>
+<div class="rows">
+ <div class="g"><div class="b" style="background:#E0C3E8">A<small>100점</small></div><div class="m"><b>월등</b><span class="pass">합격권</span><span class="d">직무에 매우 적합 · 지원동기, 회사에 대한 관심, 계획도 매우 적합</span></div><div class="r">전체 지원자의 5%<div class="bar"><i style="width:5%;background:#E0C3E8"></i></div></div></div>
+ <div class="g"><div class="b" style="background:#CDD0F0">B+<small>95점</small></div><div class="m"><b>매우 우수</b><span class="pass">합격권</span><span class="d">직무에 적합해 보임 · 지원동기, 관심, 계획도 적합해 보임</span></div><div class="r">전체 지원자의 5%<div class="bar"><i style="width:5%;background:#CDD0F0"></i></div></div></div>
+ <div class="g"><div class="b" style="background:#B8E5DE">B<small>90점</small></div><div class="m"><b>우수</b><span>직무적합성, 조직적합성 모두 평이해 보임</span></div><div class="r">전체 지원자의 20%<div class="bar"><i style="width:20%;background:#B8E5DE"></i></div></div></div>
+ <div class="g"><div class="b" style="background:#FDEFC4">C<small>80점</small></div><div class="m"><b>미흡</b><span>직무적합성, 조직적합성 모두 미달</span></div><div class="r">전체 지원자의 30%<div class="bar"><i style="width:30%;background:#FDEFC4"></i></div></div></div>
+ <div class="g"><div class="b" style="background:#FDCDBB">D<small>70점</small></div><div class="m"><b>기준 미달</b><span>최소한의 성의도 없고 확연한 역량 부족</span></div><div class="r">전체 지원자의 40%<div class="bar"><i style="width:40%;background:#FDCDBB"></i></div></div></div>
+</div></section>
+
+<section class="cta" aria-labelledby="ctah">
+ <div><h3 id="ctah">이제 직접 평가해 볼까요?</h3><p>읽은 내용을 서류평가 시뮬레이션에서 바로 써 봐요.</p>
+ <ul class="mini"><li>지원서 4개 탭 읽기</li><li>체크리스트 찾기</li><li>점수 근거 구분하기</li></ul></div>
+ <a href="resume-review-sim.html">서류평가 시뮬레이션 시작 →</a>
+</section>
+
+<nav><a href="step-2.html">← 이전 단계</a><a href="step-4.html">다음 단계 →</a></nav>
+</main></body></html>
