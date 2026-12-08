@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>면접관 훈련소 시뮬레이션</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{ --ink:#1E2B33; --soft:#4A5A63; --mute:#6A767D; --cream:#FFF9EC; --paper:#FFFDF6; --teal:#3F6E68; --tealbg:#DDF2E8; --coral:#8C5E52; --amber:#C9AD7A; --amberbg:#FFF4D1; --navy:#27415B; --sage:#E7EFE6; --gray:#F1F1EC;
   --good:#3F6E68; --good-bg:#DDF2E8; --weak:#B27D0E; --weak-bg:#FFF4D1; --biased:#C4482F; --biased-bg:#FBE4DC; --sens:#6B4E8A; --sens-bg:#EEE8F4; --star:#27415B; --star-bg:#E4EEF3; --ink-soft:#4A5A63; --line:#C9C9C0; }
@@ -129,6 +129,94 @@ a.scn{ display:block; color:inherit; text-decoration:none; }
 .foot{ margin-top:26px; font-size:12.5px; color:var(--mute); text-align:center; } body.s-result .foot{ color:#9DB2C4; }
 @media (max-width:1000px){ .gRow{ grid-template-columns:1fr; } .gResume{ transform:none; } .resGrid{ grid-template-columns:1fr; } .mapTitle{ font-size:40px; } }
 
+
+/* intro: mission letter on a desk (same as 서류평가) */
+#introScreen{ padding-top:4px; }
+.mbtns{ display:flex; flex-wrap:wrap; gap:8px; }
+.mgo{ font:inherit; font-size:14.5px; font-weight:800; color:#fff; background:#2F5D57; border:0; border-radius:10px; padding:10px 18px; cursor:pointer; min-height:44px; box-shadow:0 6px 14px rgba(47,93,87,.28); }
+.mghost{ font:inherit; font-size:13.5px; font-weight:700; color:#1F2826; background:#fff; border:1px solid rgba(31,40,38,.15); border-radius:10px; padding:9px 14px; cursor:pointer; min-height:44px; }
+.mgo:focus-visible,.mghost:focus-visible{ outline:3px solid #1F2826; outline-offset:2px; }
+.realnote{ max-width:1040px; margin:16px auto 0; display:flex; gap:10px; align-items:flex-start; font-size:14px; color:#4F5B58; word-break:keep-all; }
+.realnote b{ flex:none; font-size:12px; color:#fff; background:#8C5E52; border-radius:6px; padding:2px 9px; margin-top:1px; }
+#guideBody{ max-width:1040px; margin:18px auto 0; }
+.goal-h{ max-width:1040px; margin:30px auto 12px; font-size:20px; font-weight:800; }
+.goals{ max-width:1040px; margin:0 auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.goal{ background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px 20px; box-shadow:var(--sh); }
+.goal .gn{ display:inline-block; font-size:12px; font-weight:800; color:#fff; background:#2F5D57; border-radius:6px; padding:1px 8px; margin-bottom:10px; }
+.goal b{ display:block; font-size:17px; font-weight:800; margin-bottom:4px; }
+.goal p{ margin:0; font-size:14px; color:#4F5B58; word-break:keep-all; }
+.prep{ max-width:1040px; margin:16px auto 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px; }
+.prep-c{ background:rgba(255,255,255,.75); border:1px solid var(--line); border-radius:18px; padding:16px 20px; font-size:14px; color:#4F5B58; }
+.prep-h{ display:block; color:#1F2826; font-size:15px; margin-bottom:6px; }
+.prep-c ol{ margin:0; padding-left:18px; } .prep-c li{ margin-bottom:6px; word-break:keep-all; }
+.prep-c.team{ margin:0; }
+.prep-c.team .h{ display:block; color:#1F2826; font-size:15px; font-weight:700; margin-bottom:6px; }
+.prep-c.team li{ margin-bottom:4px; word-break:keep-all; }
+/* option B: top-down desk, application letter rising from an envelope */
+.tdesk{ position:relative; max-width:1040px; margin:0 auto; height:900px; border-radius:24px; overflow:hidden; box-shadow:0 20px 50px rgba(35,48,46,.12);
+  background:
+    repeating-linear-gradient(178deg,rgba(120,72,35,.06) 0 2px,transparent 2px 9px),
+    repeating-linear-gradient(181deg,rgba(255,235,205,.07) 0 1px,transparent 1px 23px),
+    radial-gradient(ellipse 70% 55% at 50% 45%,#D7A572 0%,#C99460 55%,#B47E4C 100%); }
+.tdesk::before{ content:""; position:absolute; inset:0; background:repeating-linear-gradient(90deg,transparent 0 179px,rgba(90,52,22,.12) 179px 181px); }
+.tobj{ position:absolute; z-index:1; box-shadow:0 14px 24px rgba(70,40,15,.28); }
+.ttab{ left:-60px; top:-40px; width:230px; height:300px; border-radius:22px; background:#F3F3F1; transform:rotate(-24deg); }
+.ttab::after{ content:""; position:absolute; inset:16px; border-radius:8px; background:linear-gradient(160deg,#4A5052,#262A2B); }
+.tkbd{ left:50%; top:-26px; width:400px; height:110px; margin-left:-200px; border-radius:10px; background:#EEEEEC; }
+.tkbd i{ position:absolute; inset:34px 14px 12px; background:repeating-linear-gradient(90deg,#fff 0 24px,#DADAD7 24px 27px); -webkit-mask:repeating-linear-gradient(0deg,#000 0 14px,transparent 14px 18px); mask:repeating-linear-gradient(0deg,#000 0 14px,transparent 14px 18px); border-radius:4px; }
+.tmouse{ right:21%; top:-10px; width:58px; height:92px; border-radius:30px 30px 32px 32px; background:linear-gradient(180deg,#FAFAF9,#E2E2DF); transform:rotate(-14deg); }
+.tcup{ right:5%; top:150px; width:118px; height:118px; border-radius:50%; background:#F3EFE8; }
+.tcup i{ position:absolute; inset:14px; border-radius:50%; background:radial-gradient(circle at 40% 35%,#7A4E31,#4A2D1B); box-shadow:inset 0 3px 8px rgba(0,0,0,.35); }
+.tcup::after{ content:""; position:absolute; right:-28px; top:44px; width:34px; height:28px; border:9px solid #F3EFE8; border-left:0; border-radius:0 16px 16px 0; box-shadow:6px 8px 10px rgba(70,40,15,.18); }
+.tnote{ right:-40px; bottom:40px; width:230px; height:300px; border-radius:6px; background:repeating-linear-gradient(180deg,#FBFAF7 0 26px,#E4E8EC 26px 27px); transform:rotate(-28deg); }
+.tnote i{ position:absolute; left:-12px; top:10px; bottom:10px; width:20px; background:repeating-linear-gradient(180deg,transparent 0 10px,#9EA4A7 10px 16px); border-radius:4px; }
+.tnote b{ position:absolute; left:60px; top:30px; width:10px; height:220px; border-radius:5px; background:linear-gradient(90deg,#C8CDD0,#F2F4F5 50%,#B3B9BC); transform:rotate(8deg); box-shadow:4px 6px 8px rgba(70,40,15,.25); }
+.hello{ position:absolute; z-index:2; left:0; right:0; top:112px; text-align:center; margin:0; font-family:'Nanum Gothic Coding',ui-monospace,monospace; font-size:17px; color:#3A2A1C; letter-spacing:-.01em; }
+.env{ position:absolute; z-index:2; left:50%; bottom:-30px; width:min(760px,90%); height:680px; transform:translateX(-50%); }
+.env-back{ position:absolute; left:0; right:0; bottom:0; height:340px; background:#5E3B2B; border-radius:10px; box-shadow:0 20px 40px rgba(50,25,10,.35); }
+.env-flap{ position:absolute; left:0; right:0; bottom:338px; height:150px; background:linear-gradient(180deg,#6E4633,#5E3B2B); clip-path:polygon(0 100%,44% 6%,50% 0,56% 6%,100% 100%); }
+.env-front{ position:absolute; left:0; right:0; bottom:0; height:120px; pointer-events:none; background:linear-gradient(180deg,#6A4331,#58372A); border-radius:0 0 10px 10px; clip-path:polygon(0 0,50% 46%,100% 0,100% 100%,0 100%); }
+.letter{ position:absolute; left:7%; right:7%; bottom:132px; background:#FBFAF7; border-radius:6px; padding:34px 46px 28px; box-shadow:0 18px 40px rgba(40,25,12,.28); transform-origin:50% 100%;
+  transform:translateY(-6px) rotate(-1.6deg); animation:rise 1.4s cubic-bezier(.2,.8,.2,1) .25s both; }
+@keyframes rise{ from{ transform:translateY(62%) rotate(0deg); } to{ transform:translateY(-6px) rotate(-1.6deg); } }
+.l-top{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px 10px; margin-bottom:18px; }
+.l-from{ font-family:'Nanum Gothic Coding',ui-monospace,monospace; font-size:13px; color:#6B7572; }
+.l-real{ flex:none; white-space:nowrap; font-size:12px; font-weight:800; color:#8C5E52; border:1.5px solid #8C5E52; border-radius:6px; padding:2px 8px; transform:rotate(3deg); }
+.l-h{ margin:0 0 10px; font-size:clamp(22px,3vw,30px); font-weight:800; line-height:1.24; letter-spacing:-.025em; color:#1F2826; word-break:keep-all; }
+.l-p{ margin:0 0 18px; font-size:14.5px; color:#4F5B58; word-break:keep-all; max-width:34em; }
+.l-label{ font-family:'Nanum Gothic Coding',ui-monospace,monospace; font-size:12px; color:#8A918F; margin-bottom:4px; }
+.l-list{ list-style:none; margin:0 0 18px; padding:0; }
+.l-list li{ display:grid; grid-template-columns:28px 120px minmax(0,1fr); gap:10px; align-items:baseline; padding:6px 0; border-bottom:1px dashed rgba(31,40,38,.16); font-size:14px; }
+.l-list span{ font-family:'Nanum Gothic Coding',ui-monospace,monospace; font-size:12px; color:#8A918F; }
+.l-list b{ font-weight:800; color:#1F2826; }
+.l-list em{ font-style:normal; font-family:'Nanum Gothic Coding',ui-monospace,monospace; font-size:12.5px; color:#6B7572; text-align:right; }
+.l-foot{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+.l-btns{ display:flex; flex-wrap:wrap; gap:8px; }
+.l-stats{ display:flex; gap:18px; font-size:11.5px; color:#6B7572; } .l-stats span{ display:flex; flex-direction:column; } .l-stats b{ font-size:15px; color:#1F2826; }
+@media (max-width:820px){
+  .tdesk{ height:auto; padding:70px 0 0; border-radius:18px; }
+  .ttab,.tnote,.tmouse{ display:none; } .tkbd{ width:260px; margin-left:-130px; top:-60px; } .tcup{ width:80px; height:80px; top:auto; bottom:20px; right:4%; }
+  .hello{ position:relative; top:auto; padding:0 20px 14px; font-size:15px; }
+  .env{ position:relative; left:auto; bottom:auto; transform:none; width:auto; height:auto; padding:0 12px 60px; }
+  .env-back{ height:180px; } .env-flap{ display:none; } .env-front{ height:56px; }
+  .letter{ position:relative; left:auto; right:auto; bottom:auto; margin:0 4% 70px; padding:24px 20px 20px; }
+  .l-list li{ grid-template-columns:24px minmax(0,1fr); } .l-list em{ grid-column:2; text-align:left; }
+}
+@media (prefers-reduced-motion:reduce){ .letter{ animation:none; } }
+@media (max-width:820px){ .goals,.prep{ grid-template-columns:minmax(0,1fr); } }
+.introTop{ max-width:1040px; margin:0 auto 12px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.introTop .pill{ text-decoration:none; color:inherit; }
+/* primary call to action on the letter: big, clear, gently pulsing */
+.l-foot{ flex-direction:column; align-items:stretch; gap:10px; }
+.l-btns{ flex-direction:column; align-items:stretch; gap:6px; }
+.l-btns .mgo{ position:relative; width:100%; min-height:62px; font-size:19px; font-weight:800; letter-spacing:-.01em; border-radius:14px; padding:14px 24px; display:flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(180deg,#356961,#2A544E); box-shadow:0 10px 24px rgba(47,93,87,.35),0 1px 0 rgba(255,255,255,.25) inset; animation:ctaPulse 2.4s ease-in-out infinite; }
+.l-btns .mgo:hover{ transform:translateY(-2px); box-shadow:0 14px 28px rgba(47,93,87,.42),0 1px 0 rgba(255,255,255,.25) inset; }
+.l-btns .mgo::after{ content:"클릭해서 시작"; position:absolute; right:14px; top:50%; transform:translateY(-50%); font-size:11.5px; font-weight:700; color:#2F5D57; background:#E9F1EF; border-radius:999px; padding:2px 9px; }
+@keyframes ctaPulse{ 0%,100%{ box-shadow:0 10px 24px rgba(47,93,87,.35),0 0 0 0 rgba(47,93,87,.35); } 50%{ box-shadow:0 10px 24px rgba(47,93,87,.35),0 0 0 10px rgba(47,93,87,0); } }
+.l-btns .mghost{ align-self:center; min-height:40px; border:0; background:none; box-shadow:none; color:#4F5B58; font-size:13.5px; text-decoration:underline; text-underline-offset:3px; padding:0 8px; }
+.l-stats{ justify-content:center; }
+@media (max-width:820px){ .l-btns .mgo::after{ display:none; } }
+@media (prefers-reduced-motion:reduce){ .l-btns .mgo{ animation:none; } }
 </style>
 <style id="theme-c">
 :root{--paper:#F8F7F4;--dots:transparent;--ink:#1F2826;--soft:#4F5B58;--mute:#6B7572;--card:rgba(255,255,255,.8);--coral:#2F5D57;--amber:#ECE7DC;--teal:#3F6E68;--navy:#34425C;--sage:#DCE6E2;--cream:#F9F8F5;--redbg:#F3E6E2;
@@ -139,13 +227,50 @@ h1{letter-spacing:-.02em}
 <body class="s-home">
 <div class="wrap">
 
-  <div id="pickScreen">
+  <div id="introScreen">
+    <div class="introTop"><a class="pill" href="index.html">← 홈</a><span class="pill" style="background:var(--amberbg)">가안</span></div>
+    <div class="tdesk">
+      <div class="tobj ttab" aria-hidden="true"></div>
+      <div class="tobj tkbd" aria-hidden="true"><i></i></div>
+      <div class="tobj tmouse" aria-hidden="true"></div>
+      <div class="tobj tcup" aria-hidden="true"><i></i></div>
+      <div class="tobj tnote" aria-hidden="true"><i></i><b></b></div>
+      <p class="hello">인사팀에서 1차 면접 위원 안내가 도착했어요.</p>
+      <div class="env">
+        <div class="env-back" aria-hidden="true"></div>
+        <div class="env-flap" aria-hidden="true"></div>
+        <article class="letter">
+          <div class="l-top"><span class="l-from">면접 안내 · 1차 실무진 면접 · 사무행정</span><span class="l-real">인사팀 면접 가이드 기준</span></div>
+          <h2 class="l-h">면접 준비부터 평가 정리까지,<br>면접관의 하루를 끝까지 해내세요</h2>
+          <p class="l-p">세 섹션으로 나눠 연습해요. 상황마다 선택지를 고르면 바로 피드백이 나오고, 끝나면 결과 화면에서 잘한 점과 놓친 점을 알려 드려요.</p>
+          <div class="l-label">연습 구성</div>
+          <ul class="l-list">
+            <li><span>01</span><b>면접 순서</b><em>면접 전 설계 · 면접 중 7단계 · 면접 후 정리</em></li>
+            <li><span>02</span><b>편차 주기</b><em>4개 역량 × 3개 답변 · 1~5점</em></li>
+            <li><span>03</span><b>돌발·특이 상황</b><em>짧은 재직 · 처우 · 긴장 등 6가지</em></li>
+          </ul>
+          <div class="l-foot">
+            <div class="l-btns"><button class="mgo" id="enterBtn">면접장 들어가기 →</button><a class="mghost" href="cheatsheet.html" style="text-decoration:none;display:inline-flex;align-items:center">면접 당일 치트시트</a></div>
+            <div class="l-stats"><span><b>15~20분</b>면접 시간</span><span><b>2~4 : 1</b>면접관 : 지원자</span></div>
+          </div>
+        </article>
+        <div class="env-front" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="prep" style="grid-template-columns:minmax(0,1fr);margin-top:20px">
+      <div class="prep-c"><b class="prep-h">이번 면접 조건 (가정)</b><ul style="margin:0;padding-left:18px">
+        <li>1차 실무진 면접 · 사무행정 신입</li><li>면접 시간 15~20분</li><li>면접관 2~4명 : 지원자 1명</li><li>면접 중 시나리오 지원자: 김동아</li></ul></div>
+    </div>
+  </div>
+
+  <div id="pickScreen" class="hidden">
     <div class="mapHead">
       <div>
         <h1 class="mapTitle">면접관 훈련소</h1>
         <p class="mapSub">사무행정 · 순서를 익히고, 점수에 편차를 주고, 돌발 상황에 대응해 보세요</p>
       </div>
-      <span style="display:flex;gap:8px;align-items:center"><a class="pill" href="index.html" style="text-decoration:none;color:inherit">← 홈</a><span class="pill" style="background:var(--amberbg)">가안</span></span>
+      <span style="display:flex;gap:8px;align-items:center"><a class="pill" href="index.html" style="text-decoration:none;color:inherit">← 홈</a><button type="button" class="pill" id="introBtn" style="cursor:pointer;font:inherit;font-size:13px;font-weight:700">미션 다시 보기</button><span class="pill" style="background:var(--amberbg)">가안</span></span>
     </div>
     <p class="mapNote">면접 순서, 점수 편차, 돌발·특이 상황 3개 섹션으로 연습해요. 한 번 끝낸 뒤 선택을 바꿔 다시 해보면 결과가 어떻게 달라지는지 볼 수 있어요.</p>
     <div class="stages" id="cards"></div>
@@ -235,34 +360,6 @@ h1{letter-spacing:-.02em}
 const TYPE_LABEL = { probe:"파고드는 질문", surface:"표면적 질문", premature:"성급한 판단형", sensitive:"조심할 질문" };
 
 const SCN = {
-  pre: {
-    name:"면접 전 준비", initial:"전", track:"면접 전", type:"준비 4단계", noFinal:true,
-    role:"사무행정 신입 채용 · 면접관 3인 · 면접 20분",
-    tagline:"안내, 질문, 기준, 분위기. 면접이 시작되기 전에 정리해 둘 네 가지를 연습해요.",
-    practice:"진행 방식 안내, 질문 구조화, 면접관 간 기준 정렬, 분위기 준비",
-    startNote:"면접 전에 준비한 만큼 면접 중 편차가 줄어요. 단계마다 평소 자연스럽게 하는 선택과 한 번 더 생각해 볼 선택을 비교해 보세요. 마지막에 단계별로 기억하면 좋은 것이 공개돼요.",
-    foundLabels:["챙김","한 번 더"],
-    comfortLabel:"지원자 입장 준비도",
-    sumHead:"면접 전 준비 결과",
-    showSensitive:false,
-    truthsTitle:"면접 전에 기억하면 좋은 것",
-    titles:["준비가 탄탄한 면접관","차분한 면접관","친절한 면접관","즉흥적인 면접관"],
-    msgs:[
-      "면접 전에 준비할 네 가지를 모두 챙기셨어요. 면접 중에 흔들릴 일이 훨씬 줄어요.",
-      "챙긴 것도 있고, 조금 더 준비하면 좋은 것도 있어요. 노란색 단계에서 다른 선택을 해 보세요.",
-      "면접 직전에 몰아서 준비하면 놓치는 게 많아요. 안내, 질문, 기준만 10분씩 챙겨도 달라져요."
-    ],
-    clock:{ label:"준비 시간", total:30, mins:[0,6,14,24] },
-    brief:[
-      "<strong>상황</strong>: 사무행정 신입 채용 면접을 앞두고 있어요. 면접관은 나와 김 팀장, 박 팀장 3명이고 지원자당 면접은 20분이에요.",
-      "<strong>준비할 것</strong>: 지원자 안내 → 질문 구조화 → 면접관 기준 정렬 → 분위기 준비",
-      "<strong>미션</strong>: 단계마다 지원자와 면접관 모두에게 도움이 되는 선택을 해 보세요."
-    ],
-    boardLabels:["진행 방식 안내","질문 구조화","면접관 기준 정렬","면접 분위기"],
-    truths:["면접 시간, 인원, 진행 순서, 메모하는 이유를 미리 안내하면 지원자가 안심하고 본래 모습으로 답해요. 질문 내용까지 알려 줄 필요는 없어요.", "공통 질문은 미리 정하고, 개방형 질문과 후속 질문(역할 → 행동 → 결과)을 준비하면 즉석 질문의 편차가 줄어요.", "평가 항목, 점수 기준, 질문 분담, 지켜야 할 태도를 면접 전에 맞춰 두면 점수 차이를 근거로 이야기할 수 있어요.", "면접관의 표정과 자세는 지원자의 첫 답변을 좌우해요. 지연되면 한마디 사과, 면접 중에는 중립적으로 고개를 끄덕여 주세요."],
-    steps:[{"title": "1. 진행 방식 사전 안내", "mission": "지원자가 면접 당일 무엇을 만나게 될지 미리 알려 주면 긴장이 줄고, 준비된 답이 아닌 본래 모습을 볼 수 있어요.", "intro": "면접 이틀 전이에요. 지원자에게 안내 문자를 보내려고 해요. 어떤 내용을 담을지 정하세요.", "options": [{"type": "premature", "text": "면접 진행 방식은 당일 현장에서 알려 드리면 됩니다. 미리 알려 주면 준비된 답변만 나올 것 같습니다.", "replyWho": "상황", "reply": "면접 당일, 대기실의 지원자: 몇 명이 들어오는지, 몇 분인지도 모르겠어서 계속 긴장됩니다.", "note": "면접의 목적은 지원자를 당황시키는 것이 아니라 실제 역량을 확인하는 것이에요. 진행 방식을 모르면 지원자는 첫 답변부터 위축되어 평소 모습을 보여 주기 어려워요.", "gain": "진행 방식을 숨김 (지원자가 긴장한 채 입장)"}, {"type": "surface", "text": "면접 일시와 장소만 문자로 보낸다.", "replyWho": "상황", "reply": "면접 당일, 지원자: 시간과 장소는 알겠는데, 면접관이 몇 분인지 얼마나 걸리는지는 모르겠습니다.", "note": "일시와 장소는 꼭 필요한 정보지만 거기서 멈추면 지원자가 상상으로 채우게 돼요. 한두 줄만 더하면 안심 효과가 커져요.", "gain": "일시·장소만 안내 (진행 방식은 모름)"}, {"type": "probe", "text": "일시·장소와 함께 면접관 수, 면접 시간(약 20분), 진행 순서(인사 → 공통 질문 → 개별 질문 → 지원자 질문), 메모하는 이유를 안내한다.", "replyWho": "상황", "reply": "면접 당일, 지원자: 미리 알려 주셔서 마음의 준비를 하고 왔습니다. 메모하시는 것도 이해했습니다.", "note": "진행 방식을 알려 주면 지원자가 안심하고, 면접관도 같은 조건에서 지원자를 비교할 수 있어요. 질문 내용은 알려 주지 않아도 돼요.", "learned": "면접 시간·순서·메모 이유를 사전에 안내함"}]}, {"title": "2. 질문 구조화하기", "mission": "질문을 즉석에서 만들지 말고, 같은 틀로 준비하면 지원자를 공정하게 비교할 수 있어요.", "intro": "이력서와 자기소개서를 읽었어요. 면접 질문을 준비하려는데 어떻게 정리할지 정하세요.", "options": [{"type": "surface", "text": "이력서를 보면서 그때그때 궁금한 점을 물어본다.", "replyWho": "상황", "reply": "면접 중: 지원자마다 받는 질문이 달라서, 면접 후 비교할 기준이 모호합니다.", "note": "즉석 질문은 자연스럽지만 지원자마다 질문이 달라져 비교하기 어려워요. 공통 질문은 미리 정해 두는 편이 좋아요.", "gain": "그때그때 질문 (지원자 간 비교 기준 없음)"}, {"type": "premature", "text": "“이 일을 잘할 수 있습니까?”, “책임감이 강합니까?”처럼 예·아니오로 답하는 질문을 정리한다.", "replyWho": "상황", "reply": "면접 중, 지원자: 네, 잘할 수 있습니다. 책임감이 강합니다.", "note": "닫힌 질문은 답을 정해 두고 있어서 지원자가 원하는 답을 하게 돼요. ‘어떻게’, ‘어떤 계기로’로 시작하는 개방형 질문이 근거를 끌어내요.", "gain": "‘네, 잘할 수 있습니다’ 같은 다짐만 얻음"}, {"type": "probe", "text": "공통 질문을 먼저 정하고, ‘어떤 상황에서 무엇을 어떻게 했는지’ 묻는 개방형 질문과 답변별 후속 질문(역할 → 행동 → 결과)을 미리 적어 둔다.", "replyWho": "상황", "reply": "면접 중, 지원자: 그 프로젝트에서 제가 맡은 역할은 자료 조사였고, 처음에 이런 방식으로 접근했습니다…", "note": "개방형 질문과 후속 질문을 준비하면 답변이 짧거나 막연해도 당황하지 않고 이어 갈 수 있어요. 후속 질문은 지원자의 답에서 나온 내용 안에서만 해요.", "learned": "공통 질문, 개방형 질문, 후속 질문 틀을 준비함"}]}, {"title": "3. 면접관끼리 기준 맞추기", "mission": "면접관마다 보는 기준이 다르면 같은 지원자도 점수가 달라져요. 시작 전에 맞춰 두세요.", "intro": "면접 시작 15분 전이에요. 함께 들어가는 면접관은 김 팀장님, 박 팀장님이고 서로 일하는 부서가 달라요.", "options": [{"type": "surface", "text": "각자 맡은 면접 경험이 많으니 알아서 진행한다.", "replyWho": "상황", "reply": "면접 후: 같은 답변인데 김 팀장님은 4점, 박 팀장님은 2점을 줬습니다. 서로 어떤 기준인지 몰랐습니다.", "note": "경험이 많은 면접관일수록 자기만의 기준이 단단해요. 평가 항목과 점수 기준은 10분만 맞춰도 편차가 크게 줄어요.", "gain": "평가 기준을 맞추지 않음"}, {"type": "premature", "text": "내가 팀장 경력이 가장 길으니 내가 생각하는 인재상을 설명하고 따라 달라고 부탁한다.", "replyWho": "상황", "reply": "면접 후: 두 팀장님 모두 제 기준으로 점수를 매겼지만, 각자의 판단은 줄었습니다.", "note": "연차나 직급으로 기준을 밀어붙이면 면접관을 여럿 둔 의미가 줄어요. 기준은 한 사람의 취향이 아니라 직무와 평가표에서 가져와야 해요.", "gain": "한 사람의 기준을 따르게 함"}, {"type": "probe", "text": "평가 항목과 점수 기준(평가표), 질문 분담, 지켜야 할 태도(합격 신호 주지 않기, 반박하지 않기)를 10분 안에 함께 확인한다.", "replyWho": "상황", "reply": "면접 후: 세 명 모두 같은 평가표를 보고 점수를 매겨서, 이견이 있어도 근거로 이야기할 수 있었습니다.", "note": "평가 항목, 척도, 질문 분담, 면접 중 태도를 미리 맞추면 점수 차이를 ‘기준 차이’가 아닌 ‘근거 차이’로 이야기할 수 있어요.", "learned": "평가 항목·척도·질문 분담·면접 태도를 함께 확인함"}]}, {"title": "4. 면접 분위기 준비하기", "mission": "면접관의 표정과 첫 인상이 지원자의 첫 답변에 영향을 줘요.", "intro": "앞 면접이 길어져서 지원자가 10분 늦게 입장하게 됐어요. 면접관은 점심시간을 놓쳐서 지친 상태예요.", "options": [{"type": "surface", "text": "바로 이어서 입장시킨다. 시간이 없으니 인사는 짧게 하고 시작한다.", "replyWho": "상황", "reply": "지원자: 많이 기다렸는데 아무 말씀도 없으셔서 눈치가 보였습니다.", "note": "일정이 밀리는 건 면접관의 잘못이 아닐 수 있어요. 다만 한마디 사과만 있어도 지원자의 긴장이 훨씬 풀려요.", "gain": "지연 안내 없이 시작"}, {"type": "premature", "text": "지친 표정과 팔짱 낀 자세는 어쩔 수 없다고 생각하고 그대로 입장한다.", "replyWho": "상황", "reply": "지원자: 면접관님들이 피곤해 보이셔서, 제 답변이 마음에 안 드시는 줄 알았습니다.", "note": "면접관의 지친 표정은 지원자에게 ‘답변이 별로다’라는 신호로 읽혀요. 입장 직전 30초 정도 표정과 자세를 점검하면 차이가 커요.", "gain": "지친 표정으로 입장 (지원자가 답변에 자신을 잃음)"}, {"type": "probe", "text": "입장 전 잠시 숨을 고르고, 지연된 점에 사과하며 시작한다. 면접 중에는 고개를 끄덕이고 눈을 맞추는 중립적인 태도를 유지한다.", "replyWho": "상황", "reply": "지원자: 기다린 시간은 괜찮았습니다. 편안한 분위기라 제 이야기를 차분히 할 수 있었습니다.", "note": "표정은 평가가 아니라 환경이에요. 지연 사과, 중립적인 표정과 자세만으로도 지원자는 자기 이야기를 더 편하게 꺼내요.", "learned": "입장 전 표정·자세를 점검하고 지연을 사과함"}]}]
-  },
-
   base: {
     name:"김동아", initial:"동", track:"신입", type:"기본 면접 흐름", noFinal:true, group:"면접 중",
     role:"사무행정 신입 지원 · 구직 10개월째 · 컴활 1급",
@@ -994,6 +1091,7 @@ function begin(id){
   el("stepTag").textContent = "상황 브리핑";
 }
 function toPick(){
+  el("introScreen").classList.add("hidden");
   el("startScreen").classList.add("hidden");
   el("playScreen").classList.add("hidden");
   el("summary").classList.add("hidden");
@@ -1008,7 +1106,7 @@ function toPick(){
   const SECS = [
     { pill:"섹션 1", color:"#3F6E68", name:"면접 순서 연습하기", sub:"면접 전 → 면접 중 → 면접 후 순서로 연습해요.",
       cards:[
-        { id:"pre",  av:"전", nm:"면접 전", tp:"준비 4단계", ds:"지원자 안내, 질문 구조화, 면접관 기준 정렬, 면접 분위기를 준비해요.", pt:"진행 방식 안내, 질문 구조화, 기준 정렬" },
+        { href:"interview-design.html", av:"전", nm:"면접 전 · 면접 설계 워크시트", tp:"6단계 · 가안", ds:"시간 예산, 공통·개별 질문 비율, 서류에서 질문 뽑기와 우선순위까지 직접 설계해요.", pt:"질문 수 정하기, 개별 질문 우선순위, 한 장짜리 질문지" },
         { id:"base", av:"중", nm:"면접 중", tp:"김동아 · 신입 · 7단계", ds:"인사 → 공통 질문 → 개별 질문 → 답변 반응 → 종료 안내. 면접의 기본 순서를 따라가요.", pt:"단계별로 챙길 것, 합격 신호 없이 반응하기" },
         { id:"post", av:"후", nm:"면접 후", tp:"디브리핑 · 9단계", ds:"피드백 정리, 유사성 오류, 등급 근거, 합격 판단 기준까지 평가를 정리해요.", pt:"근거 중심 피드백, 내 평가 지키기" }
       ] },
@@ -1042,6 +1140,8 @@ function toPick(){
 })();
 
 el("homeBtn").addEventListener("click", toPick);
+el("enterBtn").addEventListener("click", () => { el("introScreen").classList.add("hidden"); el("pickScreen").classList.remove("hidden"); window.scrollTo(0,0); });
+el("introBtn").addEventListener("click", () => { el("pickScreen").classList.add("hidden"); el("introScreen").classList.remove("hidden"); const l=document.querySelector("#introScreen .letter"); if(l){ l.style.animation="none"; void l.offsetWidth; l.style.animation=""; } window.scrollTo(0,0); });
 el("startBtn").addEventListener("click", () => {
   el("startScreen").classList.add("hidden");
   el("playScreen").classList.remove("hidden");
